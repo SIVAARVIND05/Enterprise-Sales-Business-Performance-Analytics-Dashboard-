@@ -1,0 +1,321 @@
+{
+  "id": "Q2",
+  "title": "Monthly Revenue Trend with MoM Growth % and Rolling 3-Month Revenue",
+  "rows": [
+    {
+      "year_month": "2024-01",
+      "orders": 81,
+      "net_revenue": 196416.29,
+      "gross_profit": 106936.26,
+      "prev_month_revenue": null,
+      "mom_growth_pct": null,
+      "rolling_3m_avg_revenue": 196416.29
+    },
+    {
+      "year_month": "2024-02",
+      "orders": 73,
+      "net_revenue": 247269.83,
+      "gross_profit": 131633.2,
+      "prev_month_revenue": 196416.29,
+      "mom_growth_pct": 25.89,
+      "rolling_3m_avg_revenue": 221843.06
+    },
+    {
+      "year_month": "2024-03",
+      "orders": 105,
+      "net_revenue": 351426.25,
+      "gross_profit": 174655.07,
+      "prev_month_revenue": 247269.83,
+      "mom_growth_pct": 42.12,
+      "rolling_3m_avg_revenue": 265037.46
+    },
+    {
+      "year_month": "2024-04",
+      "orders": 94,
+      "net_revenue": 310514.52,
+      "gross_profit": 159044.08,
+      "prev_month_revenue": 351426.25,
+      "mom_growth_pct": -11.64,
+      "rolling_3m_avg_revenue": 303070.2
+    },
+    {
+      "year_month": "2024-05",
+      "orders": 119,
+      "net_revenue": 436742.81,
+      "gross_profit": 222552.17,
+      "prev_month_revenue": 310514.52,
+      "mom_growth_pct": 40.65,
+      "rolling_3m_avg_revenue": 366227.86
+    },
+    {
+      "year_month": "2024-06",
+      "orders": 112,
+      "net_revenue": 339571.2,
+      "gross_profit": 169518.7,
+      "prev_month_revenue": 436742.81,
+      "mom_growth_pct": -22.25,
+      "rolling_3m_avg_revenue": 362276.18
+    },
+    {
+      "year_month": "2024-07",
+      "orders": 100,
+      "net_revenue": 342033.9,
+      "gross_profit": 177765.96,
+      "prev_month_revenue": 339571.2,
+      "mom_growth_pct": 0.73,
+      "rolling_3m_avg_revenue": 372782.64
+    },
+    {
+      "year_month": "2024-08",
+      "orders": 108,
+      "net_revenue": 401580.79,
+      "gross_profit": 191956.88,
+      "prev_month_revenue": 342033.9,
+      "mom_growth_pct": 17.41,
+      "rolling_3m_avg_revenue": 361061.96
+    },
+    {
+      "year_month": "2024-09",
+      "orders": 130,
+      "net_revenue": 393974.94,
+      "gross_profit": 200559.93,
+      "prev_month_revenue": 401580.79,
+      "mom_growth_pct": -1.89,
+      "rolling_3m_avg_revenue": 379196.54
+    },
+    {
+      "year_month": "2024-10",
+      "orders": 144,
+      "net_revenue": 485067.3,
+      "gross_profit": 255346.54,
+      "prev_month_revenue": 393974.94,
+      "mom_growth_pct": 23.12,
+      "rolling_3m_avg_revenue": 426874.34
+    },
+    {
+      "year_month": "2024-11",
+      "orders": 149,
+      "net_revenue": 643827.24,
+      "gross_profit": 309579.58,
+      "prev_month_revenue": 485067.3,
+      "mom_growth_pct": 32.73,
+      "rolling_3m_avg_revenue": 507623.16
+    },
+    {
+      "year_month": "2024-12",
+      "orders": 148,
+      "net_revenue": 492321.41,
+      "gross_profit": 263072.33,
+      "prev_month_revenue": 643827.24,
+      "mom_growth_pct": -23.53,
+      "rolling_3m_avg_revenue": 540405.32
+    },
+    {
+      "year_month": "2025-01",
+      "orders": 118,
+      "net_revenue": 406368.61,
+      "gross_profit": 200894.61,
+      "prev_month_revenue": 492321.41,
+      "mom_growth_pct": -17.46,
+      "rolling_3m_avg_revenue": 514172.42
+    },
+    {
+      "year_month": "2025-02",
+      "orders": 108,
+      "net_revenue": 362273.76,
+      "gross_profit": 175820.71,
+      "prev_month_revenue": 406368.61,
+      "mom_growth_pct": -10.85,
+      "rolling_3m_avg_revenue": 420321.26
+    },
+    {
+      "year_month": "2025-03",
+      "orders": 141,
+      "net_revenue": 503066.46,
+      "gross_profit": 258652.71,
+      "prev_month_revenue": 362273.76,
+      "mom_growth_pct": 38.86,
+      "rolling_3m_avg_revenue": 423902.94
+    },
+    {
+      "year_month": "2025-04",
+      "orders": 120,
+      "net_revenue": 410085.28,
+      "gross_profit": 196620.57,
+      "prev_month_revenue": 503066.46,
+      "mom_growth_pct": -18.48,
+      "rolling_3m_avg_revenue": 425141.83
+    },
+    {
+      "year_month": "2025-05",
+      "orders": 127,
+      "net_revenue": 448184.82,
+      "gross_profit": 222399.68,
+      "prev_month_revenue": 410085.28,
+      "mom_growth_pct": 9.29,
+      "rolling_3m_avg_revenue": 453778.85
+    },
+    {
+      "year_month": "2025-06",
+      "orders": 149,
+      "net_revenue": 522849.39,
+      "gross_profit": 260339.85,
+      "prev_month_revenue": 448184.82,
+      "mom_growth_pct": 16.66,
+      "rolling_3m_avg_revenue": 460373.16
+    },
+    {
+      "year_month": "2025-07",
+      "orders": 142,
+      "net_revenue": 513140.03,
+      "gross_profit": 277547.82,
+      "prev_month_revenue": 522849.39,
+      "mom_growth_pct": -1.86,
+      "rolling_3m_avg_revenue": 494724.75
+    },
+    {
+      "year_month": "2025-08",
+      "orders": 132,
+      "net_revenue": 436538.49,
+      "gross_profit": 219590.72,
+      "prev_month_revenue": 513140.03,
+      "mom_growth_pct": -14.93,
+      "rolling_3m_avg_revenue": 490842.64
+    },
+    {
+      "year_month": "2025-09",
+      "orders": 170,
+      "net_revenue": 574929.44,
+      "gross_profit": 310267.51,
+      "prev_month_revenue": 436538.49,
+      "mom_growth_pct": 31.7,
+      "rolling_3m_avg_revenue": 508202.65
+    },
+    {
+      "year_month": "2025-10",
+      "orders": 175,
+      "net_revenue": 597638.64,
+      "gross_profit": 304303.91,
+      "prev_month_revenue": 574929.44,
+      "mom_growth_pct": 3.95,
+      "rolling_3m_avg_revenue": 536368.86
+    },
+    {
+      "year_month": "2025-11",
+      "orders": 194,
+      "net_revenue": 738962.75,
+      "gross_profit": 365260.69,
+      "prev_month_revenue": 597638.64,
+      "mom_growth_pct": 23.65,
+      "rolling_3m_avg_revenue": 637176.94
+    },
+    {
+      "year_month": "2025-12",
+      "orders": 211,
+      "net_revenue": 719434.37,
+      "gross_profit": 369691.55,
+      "prev_month_revenue": 738962.75,
+      "mom_growth_pct": -2.64,
+      "rolling_3m_avg_revenue": 685345.25
+    },
+    {
+      "year_month": "2026-01",
+      "orders": 136,
+      "net_revenue": 443633.53,
+      "gross_profit": 229012.56,
+      "prev_month_revenue": 719434.37,
+      "mom_growth_pct": -38.34,
+      "rolling_3m_avg_revenue": 634010.22
+    },
+    {
+      "year_month": "2026-02",
+      "orders": 119,
+      "net_revenue": 439190.28,
+      "gross_profit": 221832.61,
+      "prev_month_revenue": 443633.53,
+      "mom_growth_pct": -1,
+      "rolling_3m_avg_revenue": 534086.06
+    },
+    {
+      "year_month": "2026-03",
+      "orders": 158,
+      "net_revenue": 565799.86,
+      "gross_profit": 286950.71,
+      "prev_month_revenue": 439190.28,
+      "mom_growth_pct": 28.83,
+      "rolling_3m_avg_revenue": 482874.56
+    },
+    {
+      "year_month": "2026-04",
+      "orders": 155,
+      "net_revenue": 521800.49,
+      "gross_profit": 275224.79,
+      "prev_month_revenue": 565799.86,
+      "mom_growth_pct": -7.78,
+      "rolling_3m_avg_revenue": 508930.21
+    },
+    {
+      "year_month": "2026-05",
+      "orders": 174,
+      "net_revenue": 598083.47,
+      "gross_profit": 301535.94,
+      "prev_month_revenue": 521800.49,
+      "mom_growth_pct": 14.62,
+      "rolling_3m_avg_revenue": 561894.61
+    },
+    {
+      "year_month": "2026-06",
+      "orders": 179,
+      "net_revenue": 532575.05,
+      "gross_profit": 275987.63,
+      "prev_month_revenue": 598083.47,
+      "mom_growth_pct": -10.95,
+      "rolling_3m_avg_revenue": 550819.67
+    },
+    {
+      "year_month": "2026-07",
+      "orders": 170,
+      "net_revenue": 602430.41,
+      "gross_profit": 296215.68,
+      "prev_month_revenue": 532575.05,
+      "mom_growth_pct": 13.12,
+      "rolling_3m_avg_revenue": 577696.31
+    },
+    {
+      "year_month": "2026-08",
+      "orders": 160,
+      "net_revenue": 514983.44,
+      "gross_profit": 274516.68,
+      "prev_month_revenue": 602430.41,
+      "mom_growth_pct": -14.52,
+      "rolling_3m_avg_revenue": 549996.3
+    },
+    {
+      "year_month": "2026-09",
+      "orders": 194,
+      "net_revenue": 584505.4,
+      "gross_profit": 304984.77,
+      "prev_month_revenue": 514983.44,
+      "mom_growth_pct": 13.5,
+      "rolling_3m_avg_revenue": 567306.42
+    },
+    {
+      "year_month": "2026-10",
+      "orders": 199,
+      "net_revenue": 656779.53,
+      "gross_profit": 326796.5,
+      "prev_month_revenue": 584505.4,
+      "mom_growth_pct": 12.37,
+      "rolling_3m_avg_revenue": 585422.79
+    },
+    {
+      "year_month": "2026-11",
+      "orders": 217,
+      "net_revenue": 737410.72,
+      "gross_profit": 365975.77,
+      "prev_month_revenue": 656779.53,
+      "mom_growth_pct": 12.28,
+      "rolling_3m_avg_revenue": 659565.22
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+category,sku_count,orders,units_sold,net_revenue,gross_profit,margin_pct,revenue_share_pct
+Enterprise Hardware,10,2205,7386,7116002.34,2434281.51,34.21,41.68
+Cloud & Software,8,2453,8604,4914044.02,4042149.02,82.26,28.79
+Office Furniture,8,1779,5904,2919589.15,1180033.63,40.42,17.1
+Workplace Supplies,8,2464,17471,2121775.19,1026580.51,48.38,12.43

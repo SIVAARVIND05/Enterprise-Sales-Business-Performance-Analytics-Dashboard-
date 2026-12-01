@@ -1,0 +1,5 @@
+discount_band,order_lines,net_revenue,gross_profit,margin_pct
+0% (Full Price),4615,8094328,4420152.72,54.61
+1-10% (Standard),3275,5297662.1,2698079.72,50.93
+11-15% (Promotional),1440,1957567.82,836903.46,42.75
+16%+ (Deep Discount),1201,1721852.78,727908.77,42.27

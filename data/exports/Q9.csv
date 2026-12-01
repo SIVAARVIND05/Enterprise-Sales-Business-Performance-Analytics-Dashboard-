@@ -1,0 +1,5 @@
+sales_channel,orders,net_revenue,gross_profit,margin_pct,avg_fulfillment_days,avg_order_value
+Direct Sales,1621,6750309.68,3425604.01,50.75,4,4164.29
+Online Portal,1841,5121217.8,2639627.43,51.54,2.51,2781.76
+Partner Channel,810,3612478.31,1809635.33,50.09,3.95,4459.85
+Retail Store,739,1587404.91,808177.9,50.91,0,2148.04

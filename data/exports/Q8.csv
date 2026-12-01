@@ -1,0 +1,5 @@
+region_name,regional_director,orders,customers,actual_revenue,target_revenue,revenue_variance,target_attainment_pct,actual_profit,margin_pct
+North America,Sarah Jenkins,1909,204,6660396.9,6549440.93,110955.97,101.69,3410988.96,51.21
+EMEA,Marcus Vance,1368,136,4233010.7,4158581.96,74428.74,101.79,2166312.59,51.18
+APAC,Priya Nair,1120,111,4116134.05,3670779.1,445354.95,112.13,2092884.46,50.85
+LATAM,Carlos Mendez,614,65,2061869.05,2369939.05,-308070,87,1012858.66,49.12

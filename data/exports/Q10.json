@@ -1,0 +1,34 @@
+{
+  "id": "Q10",
+  "title": "Discount Band Impact on Margin & Order Volume",
+  "rows": [
+    {
+      "discount_band": "0% (Full Price)",
+      "order_lines": 4615,
+      "net_revenue": 8094328,
+      "gross_profit": 4420152.72,
+      "margin_pct": 54.61
+    },
+    {
+      "discount_band": "1-10% (Standard)",
+      "order_lines": 3275,
+      "net_revenue": 5297662.1,
+      "gross_profit": 2698079.72,
+      "margin_pct": 50.93
+    },
+    {
+      "discount_band": "11-15% (Promotional)",
+      "order_lines": 1440,
+      "net_revenue": 1957567.82,
+      "gross_profit": 836903.46,
+      "margin_pct": 42.75
+    },
+    {
+      "discount_band": "16%+ (Deep Discount)",
+      "order_lines": 1201,
+      "net_revenue": 1721852.78,
+      "gross_profit": 727908.77,
+      "margin_pct": 42.27
+    }
+  ]
+}

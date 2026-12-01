@@ -1,0 +1,35 @@
+product_id,product_name,category,sub_category,brand,unit_cost,unit_price,standard_margin_pct
+PRD-101,"ProBook Enterprise 16"" Workstation",Enterprise Hardware,Laptops,ApexTech,920,1499,38.63
+PRD-102,"ProBook Ultra 14"" Executive",Enterprise Hardware,Laptops,ApexTech,810,1349,39.96
+PRD-103,"UltraWide 38"" Curved Monitor",Enterprise Hardware,Displays,ViewCore,440,749,41.26
+PRD-104,Dual-4K USB-C Docking Station,Enterprise Hardware,Peripherals,LinkBridge,115,229,49.78
+PRD-105,RackServer X400 Compute Node,Enterprise Hardware,Servers,CoreGrid,2450,3899,37.16
+PRD-106,MeshWiFi 7 Enterprise AP (3-Pack),Enterprise Hardware,Networking,NetPulse,360,629,42.77
+PRD-107,"SmartBoard 65"" Conference Display",Enterprise Hardware,Displays,ViewCore,1680,2499,32.77
+PRD-108,NVMe Thunderbolt 4TB Backup Array,Enterprise Hardware,Storage,CoreGrid,310,499,37.88
+PRD-109,Legacy BladeSwitch 24P (Clearance),Enterprise Hardware,Networking,NetPulse,490,540,9.26
+PRD-110,StudioCam 4K AI Meeting Bar,Enterprise Hardware,Peripherals,LinkBridge,280,549,49
+PRD-201,NovaShield Endpoint Security (10-Seat),Cloud & Software,Cybersecurity,NovaSoft,95,480,80.21
+PRD-202,DataPulse BI Analytics Suite (Annual),Cloud & Software,Analytics,NovaSoft,180,1200,85
+PRD-203,CloudVault 5TB Team Backup Plan,Cloud & Software,Cloud Storage,SkySync,65,349,81.38
+PRD-204,FlowCRM Enterprise Seat Pack (5-User),Cloud & Software,CRM & ERP,FlowWorks,140,890,84.27
+PRD-205,SignSecure eSignature Pro License,Cloud & Software,Productivity,NovaSoft,42,240,82.5
+PRD-206,DevOps CI/CD Pipeline Runner Pack,Cloud & Software,Developer Tools,SkySync,110,680,83.82
+PRD-207,ZeroTrust IAM Identity Gateway,Cloud & Software,Cybersecurity,NovaSoft,155,950,83.68
+PRD-208,CollabDesk Video & Team Suite,Cloud & Software,Productivity,FlowWorks,58,320,81.88
+PRD-301,ErgoSpine Mesh Executive Chair,Office Furniture,Seating,FormaStudio,210,449,53.23
+PRD-302,"AeroLift Electric Standing Desk 60""",Office Furniture,Desks,FormaStudio,320,649,50.69
+PRD-303,Acoustic Pod Solo Booth,Office Furniture,Pods & Booths,QuietSpace,2100,3499,39.98
+PRD-304,Modular Conference Table 10-Seat,Office Furniture,Tables,FormaStudio,890,1499,40.63
+PRD-305,Monitor Arm Dual Gas-Spring,Office Furniture,Accessories,ErgoMount,48,139,65.47
+PRD-306,Rolling Steel Pedestal Cabinet,Office Furniture,Storage,SteelCraft,135,249,45.78
+PRD-307,Glass Whiteboard 72x48 Magnetic,Office Furniture,Boards,QuietSpace,195,329,40.73
+PRD-308,Budget Task Chair Classic,Office Furniture,Seating,SteelCraft,105,139,24.46
+PRD-401,LaserToner High-Yield Pack (CMYK),Workplace Supplies,Printing,PrintMax,115,229,49.78
+PRD-402,Premium Copy Paper Case (10 Reams),Workplace Supplies,Paper,EcoPrint,28,59,52.54
+PRD-403,Heavy-Duty Cross-Cut Shredder,Workplace Supplies,Machines,SecuriOffice,110,219,49.77
+PRD-404,Ergonomic Wireless Keyboard & Mouse,Workplace Supplies,Desk Tech,LinkBridge,34,89,61.8
+PRD-405,RFID Smart Badge Starter Kit (100),Workplace Supplies,Security,SecuriOffice,68,159,57.23
+PRD-406,Thermal Shipping Label Printer Pro,Workplace Supplies,Shipping,PrintMax,88,189,53.44
+PRD-407,SurgeGuard 12-Outlet UPS Battery,Workplace Supplies,Power,CoreGrid,92,179,48.6
+PRD-408,Executive Presentation Binder Box,Workplace Supplies,Binding,EcoPrint,18,45,60

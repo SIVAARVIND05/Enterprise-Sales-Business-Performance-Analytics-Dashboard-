@@ -1,0 +1,42 @@
+{
+  "id": "Q9",
+  "title": "Sales Channel Performance & Fulfillment Speed",
+  "rows": [
+    {
+      "sales_channel": "Direct Sales",
+      "orders": 1621,
+      "net_revenue": 6750309.68,
+      "gross_profit": 3425604.01,
+      "margin_pct": 50.75,
+      "avg_fulfillment_days": 4,
+      "avg_order_value": 4164.29
+    },
+    {
+      "sales_channel": "Online Portal",
+      "orders": 1841,
+      "net_revenue": 5121217.8,
+      "gross_profit": 2639627.43,
+      "margin_pct": 51.54,
+      "avg_fulfillment_days": 2.51,
+      "avg_order_value": 2781.76
+    },
+    {
+      "sales_channel": "Partner Channel",
+      "orders": 810,
+      "net_revenue": 3612478.31,
+      "gross_profit": 1809635.33,
+      "margin_pct": 50.09,
+      "avg_fulfillment_days": 3.95,
+      "avg_order_value": 4459.85
+    },
+    {
+      "sales_channel": "Retail Store",
+      "orders": 739,
+      "net_revenue": 1587404.91,
+      "gross_profit": 808177.9,
+      "margin_pct": 50.91,
+      "avg_fulfillment_days": 0,
+      "avg_order_value": 2148.04
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "Q7",
+  "title": "Top 10 Customers by Lifetime Net Revenue",
+  "rows": [
+    {
+      "customer_id": "CUST-1194",
+      "customer_name": "Meridian Health #194",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "LATAM",
+      "order_frequency": 16,
+      "recency_days": 147,
+      "lifetime_revenue": 145577.57,
+      "lifetime_profit": 71662.66,
+      "rfm_tier": "Loyal Accounts"
+    },
+    {
+      "customer_id": "CUST-1441",
+      "customer_name": "Meridian Retail #441",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "APAC",
+      "order_frequency": 17,
+      "recency_days": 43,
+      "lifetime_revenue": 137539.21,
+      "lifetime_profit": 66273.42,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1121",
+      "customer_name": "Horizon Systems #121",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "North America",
+      "order_frequency": 19,
+      "recency_days": 9,
+      "lifetime_revenue": 135889.71,
+      "lifetime_profit": 70165.26,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1040",
+      "customer_name": "Beacon Group #040",
+      "segment": "Enterprise",
+      "loyalty_tier": "Platinum",
+      "region_name": "LATAM",
+      "order_frequency": 12,
+      "recency_days": 206,
+      "lifetime_revenue": 124961.91,
+      "lifetime_profit": 56636.84,
+      "rfm_tier": "Loyal Accounts"
+    },
+    {
+      "customer_id": "CUST-1089",
+      "customer_name": "Vertex Health #089",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "APAC",
+      "order_frequency": 19,
+      "recency_days": 130,
+      "lifetime_revenue": 122012.44,
+      "lifetime_profit": 62048.83,
+      "rfm_tier": "Loyal Accounts"
+    },
+    {
+      "customer_id": "CUST-1084",
+      "customer_name": "Catalyst Holdings #084",
+      "segment": "Enterprise",
+      "loyalty_tier": "Platinum",
+      "region_name": "North America",
+      "order_frequency": 13,
+      "recency_days": 13,
+      "lifetime_revenue": 120897.45,
+      "lifetime_profit": 58511.18,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1506",
+      "customer_name": "Vector Health #506",
+      "segment": "Enterprise",
+      "loyalty_tier": "Platinum",
+      "region_name": "North America",
+      "order_frequency": 15,
+      "recency_days": 17,
+      "lifetime_revenue": 116727.03,
+      "lifetime_profit": 65754.94,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1415",
+      "customer_name": "Beacon Retail #415",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "APAC",
+      "order_frequency": 10,
+      "recency_days": 41,
+      "lifetime_revenue": 113240.11,
+      "lifetime_profit": 49499.73,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1275",
+      "customer_name": "Vector Retail #275",
+      "segment": "Enterprise",
+      "loyalty_tier": "Gold",
+      "region_name": "North America",
+      "order_frequency": 14,
+      "recency_days": 8,
+      "lifetime_revenue": 108311.47,
+      "lifetime_profit": 52058.89,
+      "rfm_tier": "Champions"
+    },
+    {
+      "customer_id": "CUST-1176",
+      "customer_name": "Solstice Logistics #176",
+      "segment": "Enterprise",
+      "loyalty_tier": "Platinum",
+      "region_name": "North America",
+      "order_frequency": 16,
+      "recency_days": 156,
+      "lifetime_revenue": 108253.37,
+      "lifetime_profit": 69834.48,
+      "rfm_tier": "Loyal Accounts"
+    }
+  ]
+}

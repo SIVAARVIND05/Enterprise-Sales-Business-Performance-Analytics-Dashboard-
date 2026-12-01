@@ -1,0 +1,5 @@
+segment,active_customers,total_orders,orders_per_customer,net_revenue,gross_profit,avg_order_value,avg_customer_ltv,avg_discount_pct
+Enterprise,98,951,9.7,6429041.79,3308937.72,6760.3,65602.47,6.63
+Mid-Market,169,1647,9.75,5681601.14,2844730.52,3449.67,33618.94,6.63
+SMB,145,1307,9.01,2980471.36,1532873.93,2280.39,20554.97,6.39
+Consumer,104,1106,10.63,1980296.41,996502.5,1790.5,19041.31,6.42

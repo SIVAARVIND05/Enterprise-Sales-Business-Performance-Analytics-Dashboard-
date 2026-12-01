@@ -1,0 +1,50 @@
+{
+  "id": "Q5",
+  "title": "Customer Segment Performance & Purchasing Behavior",
+  "rows": [
+    {
+      "segment": "Enterprise",
+      "active_customers": 98,
+      "total_orders": 951,
+      "orders_per_customer": 9.7,
+      "net_revenue": 6429041.79,
+      "gross_profit": 3308937.72,
+      "avg_order_value": 6760.3,
+      "avg_customer_ltv": 65602.47,
+      "avg_discount_pct": 6.63
+    },
+    {
+      "segment": "Mid-Market",
+      "active_customers": 169,
+      "total_orders": 1647,
+      "orders_per_customer": 9.75,
+      "net_revenue": 5681601.14,
+      "gross_profit": 2844730.52,
+      "avg_order_value": 3449.67,
+      "avg_customer_ltv": 33618.94,
+      "avg_discount_pct": 6.63
+    },
+    {
+      "segment": "SMB",
+      "active_customers": 145,
+      "total_orders": 1307,
+      "orders_per_customer": 9.01,
+      "net_revenue": 2980471.36,
+      "gross_profit": 1532873.93,
+      "avg_order_value": 2280.39,
+      "avg_customer_ltv": 20554.97,
+      "avg_discount_pct": 6.39
+    },
+    {
+      "segment": "Consumer",
+      "active_customers": 104,
+      "total_orders": 1106,
+      "orders_per_customer": 10.63,
+      "net_revenue": 1980296.41,
+      "gross_profit": 996502.5,
+      "avg_order_value": 1790.5,
+      "avg_customer_ltv": 19041.31,
+      "avg_discount_pct": 6.42
+    }
+  ]
+}

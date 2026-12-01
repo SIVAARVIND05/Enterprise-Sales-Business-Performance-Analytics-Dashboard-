@@ -1,0 +1,5 @@
+region_id,region_name,sub_region,country,currency,regional_director
+REG-NA,North America,US & Canada,United States,USD,Sarah Jenkins
+REG-EMEA,EMEA,Western & Northern Europe,United Kingdom,USD,Marcus Vance
+REG-APAC,APAC,Asia-Pacific Hub,Singapore,USD,Priya Nair
+REG-LATAM,LATAM,Latin America,Brazil,USD,Carlos Mendez

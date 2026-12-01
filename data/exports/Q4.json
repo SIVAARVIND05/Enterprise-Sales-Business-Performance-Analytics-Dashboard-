@@ -1,0 +1,46 @@
+{
+  "id": "Q4",
+  "title": "Category Performance Breakdown",
+  "rows": [
+    {
+      "category": "Enterprise Hardware",
+      "sku_count": 10,
+      "orders": 2205,
+      "units_sold": 7386,
+      "net_revenue": 7116002.34,
+      "gross_profit": 2434281.51,
+      "margin_pct": 34.21,
+      "revenue_share_pct": 41.68
+    },
+    {
+      "category": "Cloud & Software",
+      "sku_count": 8,
+      "orders": 2453,
+      "units_sold": 8604,
+      "net_revenue": 4914044.02,
+      "gross_profit": 4042149.02,
+      "margin_pct": 82.26,
+      "revenue_share_pct": 28.79
+    },
+    {
+      "category": "Office Furniture",
+      "sku_count": 8,
+      "orders": 1779,
+      "units_sold": 5904,
+      "net_revenue": 2919589.15,
+      "gross_profit": 1180033.63,
+      "margin_pct": 40.42,
+      "revenue_share_pct": 17.1
+    },
+    {
+      "category": "Workplace Supplies",
+      "sku_count": 8,
+      "orders": 2464,
+      "units_sold": 17471,
+      "net_revenue": 2121775.19,
+      "gross_profit": 1026580.51,
+      "margin_pct": 48.38,
+      "revenue_share_pct": 12.43
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+revenue_rank,product_id,product_name,category,sub_category,units_sold,order_count,net_revenue,gross_profit,margin_pct,avg_discount_pct,line_return_rate_pct
+1,PRD-105,RackServer X400 Compute Node,Enterprise Hardware,Servers,468,161,1703200.17,555238.21,32.6,6.34,4.62
+2,PRD-202,DataPulse BI Analytics Suite (Annual),Cloud & Software,Analytics,1168,402,1316208,1105968,84.03,6.65,3.51
+3,PRD-102,"ProBook Ultra 14"" Executive",Enterprise Hardware,Laptops,993,341,1253221,446004.13,35.59,6.04,5.48
+4,PRD-101,"ProBook Enterprise 16"" Workstation",Enterprise Hardware,Laptops,803,295,1125389.24,384200.33,34.14,6.1,4.76
+5,PRD-303,Acoustic Pod Solo Booth,Office Furniture,Pods & Booths,256,92,847142.89,308102.44,36.37,5.54,4.08
+6,PRD-204,FlowCRM Enterprise Seat Pack (5-User),Cloud & Software,CRM & ERP,934,312,773632.5,642872.5,83.1,6.72,4.71
+7,PRD-207,ZeroTrust IAM Identity Gateway,Cloud & Software,Cybersecurity,855,291,766944.5,634419.5,82.72,5.8,1.66
+8,PRD-107,"SmartBoard 65"" Conference Display",Enterprise Hardware,Displays,308,96,722985.69,204698.03,28.31,6.22,3.96
+9,PRD-103,"UltraWide 38"" Curved Monitor",Enterprise Hardware,Displays,950,330,675598,254817.8,37.72,5.03,4.52
+10,PRD-201,NovaShield Endpoint Security (10-Seat),Cloud & Software,Cybersecurity,1300,453,587884.8,464384.8,78.99,6.01,3.98
+11,PRD-302,"AeroLift Electric Standing Desk 60""",Office Furniture,Desks,845,295,514624.55,239575.98,46.55,6.16,5.66
+12,PRD-304,Modular Conference Table 10-Seat,Office Furniture,Tables,354,124,491806.91,174794.39,35.54,6.53,5.26
+13,PRD-106,MeshWiFi 7 Enterprise AP (3-Pack),Enterprise Hardware,Networking,826,278,489016.05,189282.41,38.71,6.23,4.93
+14,PRD-401,LaserToner High-Yield Pack (CMYK),Workplace Supplies,Printing,2259,397,485205.2,220708.42,45.49,5.86,4.04
+15,PRD-206,DevOps CI/CD Pipeline Runner Pack,Cloud & Software,Developer Tools,715,238,453614.4,374964.4,82.66,6.18,2.77
+16,PRD-301,ErgoSpine Mesh Executive Chair,Office Furniture,Seating,1075,356,447069.3,215642.11,48.23,6.97,4.27
+17,PRD-110,StudioCam 4K AI Meeting Bar,Enterprise Hardware,Peripherals,825,280,423147.24,189765.03,44.85,6.31,3.77
+18,PRD-203,CloudVault 5TB Team Backup Plan,Cloud & Software,Cloud Storage,1124,412,368118.22,295058.22,80.15,6.06,3.87
+19,PRD-208,CollabDesk Video & Team Suite,Cloud & Software,Productivity,1114,375,334537.6,269925.6,80.69,6.25,4.28
+20,PRD-108,NVMe Thunderbolt 4TB Backup Array,Enterprise Hardware,Storage,704,255,325747.2,105395.38,32.35,6.86,0.76
+21,PRD-205,SignSecure eSignature Pro License,Cloud & Software,Productivity,1394,474,313104,254556,81.3,6.54,3.99
+22,PRD-407,SurgeGuard 12-Outlet UPS Battery,Workplace Supplies,Power,1820,310,304427.09,133239.19,43.77,6.61,2.75
+23,PRD-406,Thermal Shipping Label Printer Pro,Workplace Supplies,Shipping,1577,270,278684.28,136654,49.04,6.47,5.17
+24,PRD-405,RFID Smart Badge Starter Kit (100),Workplace Supplies,Security,1770,295,264809.73,140836.57,53.18,5.96,3.23
+25,PRD-104,Dual-4K USB-C Docking Station,Enterprise Hardware,Peripherals,1203,437,258804.35,116845.23,45.15,5.99,4.27
+26,PRD-404,Ergonomic Wireless Keyboard & Mouse,Workplace Supplies,Desk Tech,3073,518,257296.33,146512.7,56.94,6.19,3.81
+27,PRD-403,Heavy-Duty Cross-Cut Shredder,Workplace Supplies,Machines,1161,189,238515.09,108457.14,45.47,6.15,4
+28,PRD-307,Glass Whiteboard 72x48 Magnetic,Office Furniture,Boards,652,232,201630.94,70850.63,35.14,5.85,4.78
+29,PRD-402,Premium Copy Paper Case (10 Reams),Workplace Supplies,Paper,3606,615,199498.47,91100.51,45.66,6.3,5.51
+30,PRD-305,Monitor Arm Dual Gas-Spring,Office Furniture,Accessories,1319,446,171424.53,101034,58.94,6.7,4.38
+31,PRD-306,Rolling Steel Pedestal Cabinet,Office Furniture,Storage,703,238,163622.88,64941.74,39.69,6.15,5.41
+32,PRD-109,Legacy BladeSwitch 24P (Clearance),Enterprise Hardware,Networking,306,111,138893.4,-11965.04,-8.61,15.97,9.45
+33,PRD-408,Executive Presentation Binder Box,Workplace Supplies,Binding,2205,383,93339,49071.98,52.57,5.95,3.69
+34,PRD-308,Budget Task Chair Classic,Office Furniture,Seating,700,230,82267.15,5092.34,6.19,15.43,12.5

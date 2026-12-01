@@ -1,0 +1,1248 @@
+{
+  "Q1": {
+    "title": "Executive KPI Summary (Overall & By Year)",
+    "rows": [
+      {
+        "year": 2024,
+        "total_orders": 1363,
+        "active_customers": 372,
+        "units_sold": 10811,
+        "gross_revenue": 4965042,
+        "total_discounts": 324295.52,
+        "net_revenue": 4640746.48,
+        "gross_profit": 2362620.7,
+        "profit_margin_pct": 50.91,
+        "avg_order_value": 3404.8,
+        "return_rate_pct": 5.14
+      },
+      {
+        "year": 2025,
+        "total_orders": 1787,
+        "active_customers": 460,
+        "units_sold": 14102,
+        "gross_revenue": 6659194,
+        "total_discounts": 425721.96,
+        "net_revenue": 6233472.04,
+        "gross_profit": 3161390.33,
+        "profit_margin_pct": 50.72,
+        "avg_order_value": 3488.23,
+        "return_rate_pct": 4.62
+      },
+      {
+        "year": 2026,
+        "total_orders": 1861,
+        "active_customers": 504,
+        "units_sold": 14452,
+        "gross_revenue": 6618095,
+        "total_discounts": 420902.82,
+        "net_revenue": 6197192.18,
+        "gross_profit": 3159033.64,
+        "profit_margin_pct": 50.98,
+        "avg_order_value": 3330.03,
+        "return_rate_pct": 4.34
+      }
+    ]
+  },
+  "Q2": {
+    "title": "Monthly Revenue Trend with MoM Growth % and Rolling 3-Month Revenue",
+    "rows": [
+      {
+        "year_month": "2024-01",
+        "orders": 81,
+        "net_revenue": 196416.29,
+        "gross_profit": 106936.26,
+        "prev_month_revenue": null,
+        "mom_growth_pct": null,
+        "rolling_3m_avg_revenue": 196416.29
+      },
+      {
+        "year_month": "2024-02",
+        "orders": 73,
+        "net_revenue": 247269.83,
+        "gross_profit": 131633.2,
+        "prev_month_revenue": 196416.29,
+        "mom_growth_pct": 25.89,
+        "rolling_3m_avg_revenue": 221843.06
+      },
+      {
+        "year_month": "2024-03",
+        "orders": 105,
+        "net_revenue": 351426.25,
+        "gross_profit": 174655.07,
+        "prev_month_revenue": 247269.83,
+        "mom_growth_pct": 42.12,
+        "rolling_3m_avg_revenue": 265037.46
+      },
+      {
+        "year_month": "2024-04",
+        "orders": 94,
+        "net_revenue": 310514.52,
+        "gross_profit": 159044.08,
+        "prev_month_revenue": 351426.25,
+        "mom_growth_pct": -11.64,
+        "rolling_3m_avg_revenue": 303070.2
+      },
+      {
+        "year_month": "2024-05",
+        "orders": 119,
+        "net_revenue": 436742.81,
+        "gross_profit": 222552.17,
+        "prev_month_revenue": 310514.52,
+        "mom_growth_pct": 40.65,
+        "rolling_3m_avg_revenue": 366227.86
+      },
+      {
+        "year_month": "2024-06",
+        "orders": 112,
+        "net_revenue": 339571.2,
+        "gross_profit": 169518.7,
+        "prev_month_revenue": 436742.81,
+        "mom_growth_pct": -22.25,
+        "rolling_3m_avg_revenue": 362276.18
+      },
+      {
+        "year_month": "2024-07",
+        "orders": 100,
+        "net_revenue": 342033.9,
+        "gross_profit": 177765.96,
+        "prev_month_revenue": 339571.2,
+        "mom_growth_pct": 0.73,
+        "rolling_3m_avg_revenue": 372782.64
+      },
+      {
+        "year_month": "2024-08",
+        "orders": 108,
+        "net_revenue": 401580.79,
+        "gross_profit": 191956.88,
+        "prev_month_revenue": 342033.9,
+        "mom_growth_pct": 17.41,
+        "rolling_3m_avg_revenue": 361061.96
+      },
+      {
+        "year_month": "2024-09",
+        "orders": 130,
+        "net_revenue": 393974.94,
+        "gross_profit": 200559.93,
+        "prev_month_revenue": 401580.79,
+        "mom_growth_pct": -1.89,
+        "rolling_3m_avg_revenue": 379196.54
+      },
+      {
+        "year_month": "2024-10",
+        "orders": 144,
+        "net_revenue": 485067.3,
+        "gross_profit": 255346.54,
+        "prev_month_revenue": 393974.94,
+        "mom_growth_pct": 23.12,
+        "rolling_3m_avg_revenue": 426874.34
+      },
+      {
+        "year_month": "2024-11",
+        "orders": 149,
+        "net_revenue": 643827.24,
+        "gross_profit": 309579.58,
+        "prev_month_revenue": 485067.3,
+        "mom_growth_pct": 32.73,
+        "rolling_3m_avg_revenue": 507623.16
+      },
+      {
+        "year_month": "2024-12",
+        "orders": 148,
+        "net_revenue": 492321.41,
+        "gross_profit": 263072.33,
+        "prev_month_revenue": 643827.24,
+        "mom_growth_pct": -23.53,
+        "rolling_3m_avg_revenue": 540405.32
+      },
+      {
+        "year_month": "2025-01",
+        "orders": 118,
+        "net_revenue": 406368.61,
+        "gross_profit": 200894.61,
+        "prev_month_revenue": 492321.41,
+        "mom_growth_pct": -17.46,
+        "rolling_3m_avg_revenue": 514172.42
+      },
+      {
+        "year_month": "2025-02",
+        "orders": 108,
+        "net_revenue": 362273.76,
+        "gross_profit": 175820.71,
+        "prev_month_revenue": 406368.61,
+        "mom_growth_pct": -10.85,
+        "rolling_3m_avg_revenue": 420321.26
+      },
+      {
+        "year_month": "2025-03",
+        "orders": 141,
+        "net_revenue": 503066.46,
+        "gross_profit": 258652.71,
+        "prev_month_revenue": 362273.76,
+        "mom_growth_pct": 38.86,
+        "rolling_3m_avg_revenue": 423902.94
+      },
+      {
+        "year_month": "2025-04",
+        "orders": 120,
+        "net_revenue": 410085.28,
+        "gross_profit": 196620.57,
+        "prev_month_revenue": 503066.46,
+        "mom_growth_pct": -18.48,
+        "rolling_3m_avg_revenue": 425141.83
+      },
+      {
+        "year_month": "2025-05",
+        "orders": 127,
+        "net_revenue": 448184.82,
+        "gross_profit": 222399.68,
+        "prev_month_revenue": 410085.28,
+        "mom_growth_pct": 9.29,
+        "rolling_3m_avg_revenue": 453778.85
+      },
+      {
+        "year_month": "2025-06",
+        "orders": 149,
+        "net_revenue": 522849.39,
+        "gross_profit": 260339.85,
+        "prev_month_revenue": 448184.82,
+        "mom_growth_pct": 16.66,
+        "rolling_3m_avg_revenue": 460373.16
+      },
+      {
+        "year_month": "2025-07",
+        "orders": 142,
+        "net_revenue": 513140.03,
+        "gross_profit": 277547.82,
+        "prev_month_revenue": 522849.39,
+        "mom_growth_pct": -1.86,
+        "rolling_3m_avg_revenue": 494724.75
+      },
+      {
+        "year_month": "2025-08",
+        "orders": 132,
+        "net_revenue": 436538.49,
+        "gross_profit": 219590.72,
+        "prev_month_revenue": 513140.03,
+        "mom_growth_pct": -14.93,
+        "rolling_3m_avg_revenue": 490842.64
+      },
+      {
+        "year_month": "2025-09",
+        "orders": 170,
+        "net_revenue": 574929.44,
+        "gross_profit": 310267.51,
+        "prev_month_revenue": 436538.49,
+        "mom_growth_pct": 31.7,
+        "rolling_3m_avg_revenue": 508202.65
+      },
+      {
+        "year_month": "2025-10",
+        "orders": 175,
+        "net_revenue": 597638.64,
+        "gross_profit": 304303.91,
+        "prev_month_revenue": 574929.44,
+        "mom_growth_pct": 3.95,
+        "rolling_3m_avg_revenue": 536368.86
+      },
+      {
+        "year_month": "2025-11",
+        "orders": 194,
+        "net_revenue": 738962.75,
+        "gross_profit": 365260.69,
+        "prev_month_revenue": 597638.64,
+        "mom_growth_pct": 23.65,
+        "rolling_3m_avg_revenue": 637176.94
+      },
+      {
+        "year_month": "2025-12",
+        "orders": 211,
+        "net_revenue": 719434.37,
+        "gross_profit": 369691.55,
+        "prev_month_revenue": 738962.75,
+        "mom_growth_pct": -2.64,
+        "rolling_3m_avg_revenue": 685345.25
+      },
+      {
+        "year_month": "2026-01",
+        "orders": 136,
+        "net_revenue": 443633.53,
+        "gross_profit": 229012.56,
+        "prev_month_revenue": 719434.37,
+        "mom_growth_pct": -38.34,
+        "rolling_3m_avg_revenue": 634010.22
+      },
+      {
+        "year_month": "2026-02",
+        "orders": 119,
+        "net_revenue": 439190.28,
+        "gross_profit": 221832.61,
+        "prev_month_revenue": 443633.53,
+        "mom_growth_pct": -1,
+        "rolling_3m_avg_revenue": 534086.06
+      },
+      {
+        "year_month": "2026-03",
+        "orders": 158,
+        "net_revenue": 565799.86,
+        "gross_profit": 286950.71,
+        "prev_month_revenue": 439190.28,
+        "mom_growth_pct": 28.83,
+        "rolling_3m_avg_revenue": 482874.56
+      },
+      {
+        "year_month": "2026-04",
+        "orders": 155,
+        "net_revenue": 521800.49,
+        "gross_profit": 275224.79,
+        "prev_month_revenue": 565799.86,
+        "mom_growth_pct": -7.78,
+        "rolling_3m_avg_revenue": 508930.21
+      },
+      {
+        "year_month": "2026-05",
+        "orders": 174,
+        "net_revenue": 598083.47,
+        "gross_profit": 301535.94,
+        "prev_month_revenue": 521800.49,
+        "mom_growth_pct": 14.62,
+        "rolling_3m_avg_revenue": 561894.61
+      },
+      {
+        "year_month": "2026-06",
+        "orders": 179,
+        "net_revenue": 532575.05,
+        "gross_profit": 275987.63,
+        "prev_month_revenue": 598083.47,
+        "mom_growth_pct": -10.95,
+        "rolling_3m_avg_revenue": 550819.67
+      },
+      {
+        "year_month": "2026-07",
+        "orders": 170,
+        "net_revenue": 602430.41,
+        "gross_profit": 296215.68,
+        "prev_month_revenue": 532575.05,
+        "mom_growth_pct": 13.12,
+        "rolling_3m_avg_revenue": 577696.31
+      },
+      {
+        "year_month": "2026-08",
+        "orders": 160,
+        "net_revenue": 514983.44,
+        "gross_profit": 274516.68,
+        "prev_month_revenue": 602430.41,
+        "mom_growth_pct": -14.52,
+        "rolling_3m_avg_revenue": 549996.3
+      },
+      {
+        "year_month": "2026-09",
+        "orders": 194,
+        "net_revenue": 584505.4,
+        "gross_profit": 304984.77,
+        "prev_month_revenue": 514983.44,
+        "mom_growth_pct": 13.5,
+        "rolling_3m_avg_revenue": 567306.42
+      },
+      {
+        "year_month": "2026-10",
+        "orders": 199,
+        "net_revenue": 656779.53,
+        "gross_profit": 326796.5,
+        "prev_month_revenue": 584505.4,
+        "mom_growth_pct": 12.37,
+        "rolling_3m_avg_revenue": 585422.79
+      },
+      {
+        "year_month": "2026-11",
+        "orders": 217,
+        "net_revenue": 737410.72,
+        "gross_profit": 365975.77,
+        "prev_month_revenue": 656779.53,
+        "mom_growth_pct": 12.28,
+        "rolling_3m_avg_revenue": 659565.22
+      }
+    ]
+  },
+  "Q3": {
+    "title": "Top 10 & Bottom 5 Products by Net Revenue & Margin Performance",
+    "rows": [
+      {
+        "revenue_rank": 1,
+        "product_id": "PRD-105",
+        "product_name": "RackServer X400 Compute Node",
+        "category": "Enterprise Hardware",
+        "sub_category": "Servers",
+        "units_sold": 468,
+        "order_count": 161,
+        "net_revenue": 1703200.17,
+        "gross_profit": 555238.21,
+        "margin_pct": 32.6,
+        "avg_discount_pct": 6.34,
+        "line_return_rate_pct": 4.62
+      },
+      {
+        "revenue_rank": 2,
+        "product_id": "PRD-202",
+        "product_name": "DataPulse BI Analytics Suite (Annual)",
+        "category": "Cloud & Software",
+        "sub_category": "Analytics",
+        "units_sold": 1168,
+        "order_count": 402,
+        "net_revenue": 1316208,
+        "gross_profit": 1105968,
+        "margin_pct": 84.03,
+        "avg_discount_pct": 6.65,
+        "line_return_rate_pct": 3.51
+      },
+      {
+        "revenue_rank": 3,
+        "product_id": "PRD-102",
+        "product_name": "ProBook Ultra 14\" Executive",
+        "category": "Enterprise Hardware",
+        "sub_category": "Laptops",
+        "units_sold": 993,
+        "order_count": 341,
+        "net_revenue": 1253221,
+        "gross_profit": 446004.13,
+        "margin_pct": 35.59,
+        "avg_discount_pct": 6.04,
+        "line_return_rate_pct": 5.48
+      },
+      {
+        "revenue_rank": 4,
+        "product_id": "PRD-101",
+        "product_name": "ProBook Enterprise 16\" Workstation",
+        "category": "Enterprise Hardware",
+        "sub_category": "Laptops",
+        "units_sold": 803,
+        "order_count": 295,
+        "net_revenue": 1125389.24,
+        "gross_profit": 384200.33,
+        "margin_pct": 34.14,
+        "avg_discount_pct": 6.1,
+        "line_return_rate_pct": 4.76
+      },
+      {
+        "revenue_rank": 5,
+        "product_id": "PRD-303",
+        "product_name": "Acoustic Pod Solo Booth",
+        "category": "Office Furniture",
+        "sub_category": "Pods & Booths",
+        "units_sold": 256,
+        "order_count": 92,
+        "net_revenue": 847142.89,
+        "gross_profit": 308102.44,
+        "margin_pct": 36.37,
+        "avg_discount_pct": 5.54,
+        "line_return_rate_pct": 4.08
+      },
+      {
+        "revenue_rank": 6,
+        "product_id": "PRD-204",
+        "product_name": "FlowCRM Enterprise Seat Pack (5-User)",
+        "category": "Cloud & Software",
+        "sub_category": "CRM & ERP",
+        "units_sold": 934,
+        "order_count": 312,
+        "net_revenue": 773632.5,
+        "gross_profit": 642872.5,
+        "margin_pct": 83.1,
+        "avg_discount_pct": 6.72,
+        "line_return_rate_pct": 4.71
+      },
+      {
+        "revenue_rank": 7,
+        "product_id": "PRD-207",
+        "product_name": "ZeroTrust IAM Identity Gateway",
+        "category": "Cloud & Software",
+        "sub_category": "Cybersecurity",
+        "units_sold": 855,
+        "order_count": 291,
+        "net_revenue": 766944.5,
+        "gross_profit": 634419.5,
+        "margin_pct": 82.72,
+        "avg_discount_pct": 5.8,
+        "line_return_rate_pct": 1.66
+      },
+      {
+        "revenue_rank": 8,
+        "product_id": "PRD-107",
+        "product_name": "SmartBoard 65\" Conference Display",
+        "category": "Enterprise Hardware",
+        "sub_category": "Displays",
+        "units_sold": 308,
+        "order_count": 96,
+        "net_revenue": 722985.69,
+        "gross_profit": 204698.03,
+        "margin_pct": 28.31,
+        "avg_discount_pct": 6.22,
+        "line_return_rate_pct": 3.96
+      },
+      {
+        "revenue_rank": 9,
+        "product_id": "PRD-103",
+        "product_name": "UltraWide 38\" Curved Monitor",
+        "category": "Enterprise Hardware",
+        "sub_category": "Displays",
+        "units_sold": 950,
+        "order_count": 330,
+        "net_revenue": 675598,
+        "gross_profit": 254817.8,
+        "margin_pct": 37.72,
+        "avg_discount_pct": 5.03,
+        "line_return_rate_pct": 4.52
+      },
+      {
+        "revenue_rank": 10,
+        "product_id": "PRD-201",
+        "product_name": "NovaShield Endpoint Security (10-Seat)",
+        "category": "Cloud & Software",
+        "sub_category": "Cybersecurity",
+        "units_sold": 1300,
+        "order_count": 453,
+        "net_revenue": 587884.8,
+        "gross_profit": 464384.8,
+        "margin_pct": 78.99,
+        "avg_discount_pct": 6.01,
+        "line_return_rate_pct": 3.98
+      },
+      {
+        "revenue_rank": 11,
+        "product_id": "PRD-302",
+        "product_name": "AeroLift Electric Standing Desk 60\"",
+        "category": "Office Furniture",
+        "sub_category": "Desks",
+        "units_sold": 845,
+        "order_count": 295,
+        "net_revenue": 514624.55,
+        "gross_profit": 239575.98,
+        "margin_pct": 46.55,
+        "avg_discount_pct": 6.16,
+        "line_return_rate_pct": 5.66
+      },
+      {
+        "revenue_rank": 12,
+        "product_id": "PRD-304",
+        "product_name": "Modular Conference Table 10-Seat",
+        "category": "Office Furniture",
+        "sub_category": "Tables",
+        "units_sold": 354,
+        "order_count": 124,
+        "net_revenue": 491806.91,
+        "gross_profit": 174794.39,
+        "margin_pct": 35.54,
+        "avg_discount_pct": 6.53,
+        "line_return_rate_pct": 5.26
+      },
+      {
+        "revenue_rank": 13,
+        "product_id": "PRD-106",
+        "product_name": "MeshWiFi 7 Enterprise AP (3-Pack)",
+        "category": "Enterprise Hardware",
+        "sub_category": "Networking",
+        "units_sold": 826,
+        "order_count": 278,
+        "net_revenue": 489016.05,
+        "gross_profit": 189282.41,
+        "margin_pct": 38.71,
+        "avg_discount_pct": 6.23,
+        "line_return_rate_pct": 4.93
+      },
+      {
+        "revenue_rank": 14,
+        "product_id": "PRD-401",
+        "product_name": "LaserToner High-Yield Pack (CMYK)",
+        "category": "Workplace Supplies",
+        "sub_category": "Printing",
+        "units_sold": 2259,
+        "order_count": 397,
+        "net_revenue": 485205.2,
+        "gross_profit": 220708.42,
+        "margin_pct": 45.49,
+        "avg_discount_pct": 5.86,
+        "line_return_rate_pct": 4.04
+      },
+      {
+        "revenue_rank": 15,
+        "product_id": "PRD-206",
+        "product_name": "DevOps CI/CD Pipeline Runner Pack",
+        "category": "Cloud & Software",
+        "sub_category": "Developer Tools",
+        "units_sold": 715,
+        "order_count": 238,
+        "net_revenue": 453614.4,
+        "gross_profit": 374964.4,
+        "margin_pct": 82.66,
+        "avg_discount_pct": 6.18,
+        "line_return_rate_pct": 2.77
+      },
+      {
+        "revenue_rank": 16,
+        "product_id": "PRD-301",
+        "product_name": "ErgoSpine Mesh Executive Chair",
+        "category": "Office Furniture",
+        "sub_category": "Seating",
+        "units_sold": 1075,
+        "order_count": 356,
+        "net_revenue": 447069.3,
+        "gross_profit": 215642.11,
+        "margin_pct": 48.23,
+        "avg_discount_pct": 6.97,
+        "line_return_rate_pct": 4.27
+      },
+      {
+        "revenue_rank": 17,
+        "product_id": "PRD-110",
+        "product_name": "StudioCam 4K AI Meeting Bar",
+        "category": "Enterprise Hardware",
+        "sub_category": "Peripherals",
+        "units_sold": 825,
+        "order_count": 280,
+        "net_revenue": 423147.24,
+        "gross_profit": 189765.03,
+        "margin_pct": 44.85,
+        "avg_discount_pct": 6.31,
+        "line_return_rate_pct": 3.77
+      },
+      {
+        "revenue_rank": 18,
+        "product_id": "PRD-203",
+        "product_name": "CloudVault 5TB Team Backup Plan",
+        "category": "Cloud & Software",
+        "sub_category": "Cloud Storage",
+        "units_sold": 1124,
+        "order_count": 412,
+        "net_revenue": 368118.22,
+        "gross_profit": 295058.22,
+        "margin_pct": 80.15,
+        "avg_discount_pct": 6.06,
+        "line_return_rate_pct": 3.87
+      },
+      {
+        "revenue_rank": 19,
+        "product_id": "PRD-208",
+        "product_name": "CollabDesk Video & Team Suite",
+        "category": "Cloud & Software",
+        "sub_category": "Productivity",
+        "units_sold": 1114,
+        "order_count": 375,
+        "net_revenue": 334537.6,
+        "gross_profit": 269925.6,
+        "margin_pct": 80.69,
+        "avg_discount_pct": 6.25,
+        "line_return_rate_pct": 4.28
+      },
+      {
+        "revenue_rank": 20,
+        "product_id": "PRD-108",
+        "product_name": "NVMe Thunderbolt 4TB Backup Array",
+        "category": "Enterprise Hardware",
+        "sub_category": "Storage",
+        "units_sold": 704,
+        "order_count": 255,
+        "net_revenue": 325747.2,
+        "gross_profit": 105395.38,
+        "margin_pct": 32.35,
+        "avg_discount_pct": 6.86,
+        "line_return_rate_pct": 0.76
+      },
+      {
+        "revenue_rank": 21,
+        "product_id": "PRD-205",
+        "product_name": "SignSecure eSignature Pro License",
+        "category": "Cloud & Software",
+        "sub_category": "Productivity",
+        "units_sold": 1394,
+        "order_count": 474,
+        "net_revenue": 313104,
+        "gross_profit": 254556,
+        "margin_pct": 81.3,
+        "avg_discount_pct": 6.54,
+        "line_return_rate_pct": 3.99
+      },
+      {
+        "revenue_rank": 22,
+        "product_id": "PRD-407",
+        "product_name": "SurgeGuard 12-Outlet UPS Battery",
+        "category": "Workplace Supplies",
+        "sub_category": "Power",
+        "units_sold": 1820,
+        "order_count": 310,
+        "net_revenue": 304427.09,
+        "gross_profit": 133239.19,
+        "margin_pct": 43.77,
+        "avg_discount_pct": 6.61,
+        "line_return_rate_pct": 2.75
+      },
+      {
+        "revenue_rank": 23,
+        "product_id": "PRD-406",
+        "product_name": "Thermal Shipping Label Printer Pro",
+        "category": "Workplace Supplies",
+        "sub_category": "Shipping",
+        "units_sold": 1577,
+        "order_count": 270,
+        "net_revenue": 278684.28,
+        "gross_profit": 136654,
+        "margin_pct": 49.04,
+        "avg_discount_pct": 6.47,
+        "line_return_rate_pct": 5.17
+      },
+      {
+        "revenue_rank": 24,
+        "product_id": "PRD-405",
+        "product_name": "RFID Smart Badge Starter Kit (100)",
+        "category": "Workplace Supplies",
+        "sub_category": "Security",
+        "units_sold": 1770,
+        "order_count": 295,
+        "net_revenue": 264809.73,
+        "gross_profit": 140836.57,
+        "margin_pct": 53.18,
+        "avg_discount_pct": 5.96,
+        "line_return_rate_pct": 3.23
+      },
+      {
+        "revenue_rank": 25,
+        "product_id": "PRD-104",
+        "product_name": "Dual-4K USB-C Docking Station",
+        "category": "Enterprise Hardware",
+        "sub_category": "Peripherals",
+        "units_sold": 1203,
+        "order_count": 437,
+        "net_revenue": 258804.35,
+        "gross_profit": 116845.23,
+        "margin_pct": 45.15,
+        "avg_discount_pct": 5.99,
+        "line_return_rate_pct": 4.27
+      },
+      {
+        "revenue_rank": 26,
+        "product_id": "PRD-404",
+        "product_name": "Ergonomic Wireless Keyboard & Mouse",
+        "category": "Workplace Supplies",
+        "sub_category": "Desk Tech",
+        "units_sold": 3073,
+        "order_count": 518,
+        "net_revenue": 257296.33,
+        "gross_profit": 146512.7,
+        "margin_pct": 56.94,
+        "avg_discount_pct": 6.19,
+        "line_return_rate_pct": 3.81
+      },
+      {
+        "revenue_rank": 27,
+        "product_id": "PRD-403",
+        "product_name": "Heavy-Duty Cross-Cut Shredder",
+        "category": "Workplace Supplies",
+        "sub_category": "Machines",
+        "units_sold": 1161,
+        "order_count": 189,
+        "net_revenue": 238515.09,
+        "gross_profit": 108457.14,
+        "margin_pct": 45.47,
+        "avg_discount_pct": 6.15,
+        "line_return_rate_pct": 4
+      },
+      {
+        "revenue_rank": 28,
+        "product_id": "PRD-307",
+        "product_name": "Glass Whiteboard 72x48 Magnetic",
+        "category": "Office Furniture",
+        "sub_category": "Boards",
+        "units_sold": 652,
+        "order_count": 232,
+        "net_revenue": 201630.94,
+        "gross_profit": 70850.63,
+        "margin_pct": 35.14,
+        "avg_discount_pct": 5.85,
+        "line_return_rate_pct": 4.78
+      },
+      {
+        "revenue_rank": 29,
+        "product_id": "PRD-402",
+        "product_name": "Premium Copy Paper Case (10 Reams)",
+        "category": "Workplace Supplies",
+        "sub_category": "Paper",
+        "units_sold": 3606,
+        "order_count": 615,
+        "net_revenue": 199498.47,
+        "gross_profit": 91100.51,
+        "margin_pct": 45.66,
+        "avg_discount_pct": 6.3,
+        "line_return_rate_pct": 5.51
+      },
+      {
+        "revenue_rank": 30,
+        "product_id": "PRD-305",
+        "product_name": "Monitor Arm Dual Gas-Spring",
+        "category": "Office Furniture",
+        "sub_category": "Accessories",
+        "units_sold": 1319,
+        "order_count": 446,
+        "net_revenue": 171424.53,
+        "gross_profit": 101034,
+        "margin_pct": 58.94,
+        "avg_discount_pct": 6.7,
+        "line_return_rate_pct": 4.38
+      },
+      {
+        "revenue_rank": 31,
+        "product_id": "PRD-306",
+        "product_name": "Rolling Steel Pedestal Cabinet",
+        "category": "Office Furniture",
+        "sub_category": "Storage",
+        "units_sold": 703,
+        "order_count": 238,
+        "net_revenue": 163622.88,
+        "gross_profit": 64941.74,
+        "margin_pct": 39.69,
+        "avg_discount_pct": 6.15,
+        "line_return_rate_pct": 5.41
+      },
+      {
+        "revenue_rank": 32,
+        "product_id": "PRD-109",
+        "product_name": "Legacy BladeSwitch 24P (Clearance)",
+        "category": "Enterprise Hardware",
+        "sub_category": "Networking",
+        "units_sold": 306,
+        "order_count": 111,
+        "net_revenue": 138893.4,
+        "gross_profit": -11965.04,
+        "margin_pct": -8.61,
+        "avg_discount_pct": 15.97,
+        "line_return_rate_pct": 9.45
+      },
+      {
+        "revenue_rank": 33,
+        "product_id": "PRD-408",
+        "product_name": "Executive Presentation Binder Box",
+        "category": "Workplace Supplies",
+        "sub_category": "Binding",
+        "units_sold": 2205,
+        "order_count": 383,
+        "net_revenue": 93339,
+        "gross_profit": 49071.98,
+        "margin_pct": 52.57,
+        "avg_discount_pct": 5.95,
+        "line_return_rate_pct": 3.69
+      },
+      {
+        "revenue_rank": 34,
+        "product_id": "PRD-308",
+        "product_name": "Budget Task Chair Classic",
+        "category": "Office Furniture",
+        "sub_category": "Seating",
+        "units_sold": 700,
+        "order_count": 230,
+        "net_revenue": 82267.15,
+        "gross_profit": 5092.34,
+        "margin_pct": 6.19,
+        "avg_discount_pct": 15.43,
+        "line_return_rate_pct": 12.5
+      }
+    ]
+  },
+  "Q4": {
+    "title": "Category Performance Breakdown",
+    "rows": [
+      {
+        "category": "Enterprise Hardware",
+        "sku_count": 10,
+        "orders": 2205,
+        "units_sold": 7386,
+        "net_revenue": 7116002.34,
+        "gross_profit": 2434281.51,
+        "margin_pct": 34.21,
+        "revenue_share_pct": 41.68
+      },
+      {
+        "category": "Cloud & Software",
+        "sku_count": 8,
+        "orders": 2453,
+        "units_sold": 8604,
+        "net_revenue": 4914044.02,
+        "gross_profit": 4042149.02,
+        "margin_pct": 82.26,
+        "revenue_share_pct": 28.79
+      },
+      {
+        "category": "Office Furniture",
+        "sku_count": 8,
+        "orders": 1779,
+        "units_sold": 5904,
+        "net_revenue": 2919589.15,
+        "gross_profit": 1180033.63,
+        "margin_pct": 40.42,
+        "revenue_share_pct": 17.1
+      },
+      {
+        "category": "Workplace Supplies",
+        "sku_count": 8,
+        "orders": 2464,
+        "units_sold": 17471,
+        "net_revenue": 2121775.19,
+        "gross_profit": 1026580.51,
+        "margin_pct": 48.38,
+        "revenue_share_pct": 12.43
+      }
+    ]
+  },
+  "Q5": {
+    "title": "Customer Segment Performance & Purchasing Behavior",
+    "rows": [
+      {
+        "segment": "Enterprise",
+        "active_customers": 98,
+        "total_orders": 951,
+        "orders_per_customer": 9.7,
+        "net_revenue": 6429041.79,
+        "gross_profit": 3308937.72,
+        "avg_order_value": 6760.3,
+        "avg_customer_ltv": 65602.47,
+        "avg_discount_pct": 6.63
+      },
+      {
+        "segment": "Mid-Market",
+        "active_customers": 169,
+        "total_orders": 1647,
+        "orders_per_customer": 9.75,
+        "net_revenue": 5681601.14,
+        "gross_profit": 2844730.52,
+        "avg_order_value": 3449.67,
+        "avg_customer_ltv": 33618.94,
+        "avg_discount_pct": 6.63
+      },
+      {
+        "segment": "SMB",
+        "active_customers": 145,
+        "total_orders": 1307,
+        "orders_per_customer": 9.01,
+        "net_revenue": 2980471.36,
+        "gross_profit": 1532873.93,
+        "avg_order_value": 2280.39,
+        "avg_customer_ltv": 20554.97,
+        "avg_discount_pct": 6.39
+      },
+      {
+        "segment": "Consumer",
+        "active_customers": 104,
+        "total_orders": 1106,
+        "orders_per_customer": 10.63,
+        "net_revenue": 1980296.41,
+        "gross_profit": 996502.5,
+        "avg_order_value": 1790.5,
+        "avg_customer_ltv": 19041.31,
+        "avg_discount_pct": 6.42
+      }
+    ]
+  },
+  "Q6": {
+    "title": "RFM Customer Tier Distribution & Value Concentration",
+    "rows": [
+      {
+        "rfm_tier": "Champions",
+        "customer_count": 107,
+        "customer_share_pct": 20.74,
+        "avg_recency_days": 21.4,
+        "avg_orders": 13.6,
+        "total_revenue": 5811897.79,
+        "revenue_share_pct": 34.04,
+        "avg_customer_revenue": 54316.8
+      },
+      {
+        "rfm_tier": "Loyal Accounts",
+        "customer_count": 133,
+        "customer_share_pct": 25.78,
+        "avg_recency_days": 100.3,
+        "avg_orders": 13,
+        "total_revenue": 5247454.38,
+        "revenue_share_pct": 30.74,
+        "avg_customer_revenue": 39454.54
+      },
+      {
+        "rfm_tier": "Needs Re-engagement",
+        "customer_count": 143,
+        "customer_share_pct": 27.71,
+        "avg_recency_days": 119,
+        "avg_orders": 6.4,
+        "total_revenue": 2870488.07,
+        "revenue_share_pct": 16.81,
+        "avg_customer_revenue": 20073.34
+      },
+      {
+        "rfm_tier": "At-Risk High Value",
+        "customer_count": 40,
+        "customer_share_pct": 7.75,
+        "avg_recency_days": 153.9,
+        "avg_orders": 7.5,
+        "total_revenue": 1750616.6,
+        "revenue_share_pct": 10.25,
+        "avg_customer_revenue": 43765.42
+      },
+      {
+        "rfm_tier": "Promising / Recent",
+        "customer_count": 93,
+        "customer_share_pct": 18.02,
+        "avg_recency_days": 23.4,
+        "avg_orders": 6.6,
+        "total_revenue": 1390953.86,
+        "revenue_share_pct": 8.15,
+        "avg_customer_revenue": 14956.49
+      }
+    ]
+  },
+  "Q7": {
+    "title": "Top 10 Customers by Lifetime Net Revenue",
+    "rows": [
+      {
+        "customer_id": "CUST-1194",
+        "customer_name": "Meridian Health #194",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "LATAM",
+        "order_frequency": 16,
+        "recency_days": 147,
+        "lifetime_revenue": 145577.57,
+        "lifetime_profit": 71662.66,
+        "rfm_tier": "Loyal Accounts"
+      },
+      {
+        "customer_id": "CUST-1441",
+        "customer_name": "Meridian Retail #441",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "APAC",
+        "order_frequency": 17,
+        "recency_days": 43,
+        "lifetime_revenue": 137539.21,
+        "lifetime_profit": 66273.42,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1121",
+        "customer_name": "Horizon Systems #121",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "North America",
+        "order_frequency": 19,
+        "recency_days": 9,
+        "lifetime_revenue": 135889.71,
+        "lifetime_profit": 70165.26,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1040",
+        "customer_name": "Beacon Group #040",
+        "segment": "Enterprise",
+        "loyalty_tier": "Platinum",
+        "region_name": "LATAM",
+        "order_frequency": 12,
+        "recency_days": 206,
+        "lifetime_revenue": 124961.91,
+        "lifetime_profit": 56636.84,
+        "rfm_tier": "Loyal Accounts"
+      },
+      {
+        "customer_id": "CUST-1089",
+        "customer_name": "Vertex Health #089",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "APAC",
+        "order_frequency": 19,
+        "recency_days": 130,
+        "lifetime_revenue": 122012.44,
+        "lifetime_profit": 62048.83,
+        "rfm_tier": "Loyal Accounts"
+      },
+      {
+        "customer_id": "CUST-1084",
+        "customer_name": "Catalyst Holdings #084",
+        "segment": "Enterprise",
+        "loyalty_tier": "Platinum",
+        "region_name": "North America",
+        "order_frequency": 13,
+        "recency_days": 13,
+        "lifetime_revenue": 120897.45,
+        "lifetime_profit": 58511.18,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1506",
+        "customer_name": "Vector Health #506",
+        "segment": "Enterprise",
+        "loyalty_tier": "Platinum",
+        "region_name": "North America",
+        "order_frequency": 15,
+        "recency_days": 17,
+        "lifetime_revenue": 116727.03,
+        "lifetime_profit": 65754.94,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1415",
+        "customer_name": "Beacon Retail #415",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "APAC",
+        "order_frequency": 10,
+        "recency_days": 41,
+        "lifetime_revenue": 113240.11,
+        "lifetime_profit": 49499.73,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1275",
+        "customer_name": "Vector Retail #275",
+        "segment": "Enterprise",
+        "loyalty_tier": "Gold",
+        "region_name": "North America",
+        "order_frequency": 14,
+        "recency_days": 8,
+        "lifetime_revenue": 108311.47,
+        "lifetime_profit": 52058.89,
+        "rfm_tier": "Champions"
+      },
+      {
+        "customer_id": "CUST-1176",
+        "customer_name": "Solstice Logistics #176",
+        "segment": "Enterprise",
+        "loyalty_tier": "Platinum",
+        "region_name": "North America",
+        "order_frequency": 16,
+        "recency_days": 156,
+        "lifetime_revenue": 108253.37,
+        "lifetime_profit": 69834.48,
+        "rfm_tier": "Loyal Accounts"
+      }
+    ]
+  },
+  "Q8": {
+    "title": "Regional Performance vs Sales Targets (Actual vs Target Variance & Attainment %)",
+    "rows": [
+      {
+        "region_name": "North America",
+        "regional_director": "Sarah Jenkins",
+        "orders": 1909,
+        "customers": 204,
+        "actual_revenue": 6660396.9,
+        "target_revenue": 6549440.93,
+        "revenue_variance": 110955.97,
+        "target_attainment_pct": 101.69,
+        "actual_profit": 3410988.96,
+        "margin_pct": 51.21
+      },
+      {
+        "region_name": "EMEA",
+        "regional_director": "Marcus Vance",
+        "orders": 1368,
+        "customers": 136,
+        "actual_revenue": 4233010.7,
+        "target_revenue": 4158581.96,
+        "revenue_variance": 74428.74,
+        "target_attainment_pct": 101.79,
+        "actual_profit": 2166312.59,
+        "margin_pct": 51.18
+      },
+      {
+        "region_name": "APAC",
+        "regional_director": "Priya Nair",
+        "orders": 1120,
+        "customers": 111,
+        "actual_revenue": 4116134.05,
+        "target_revenue": 3670779.1,
+        "revenue_variance": 445354.95,
+        "target_attainment_pct": 112.13,
+        "actual_profit": 2092884.46,
+        "margin_pct": 50.85
+      },
+      {
+        "region_name": "LATAM",
+        "regional_director": "Carlos Mendez",
+        "orders": 614,
+        "customers": 65,
+        "actual_revenue": 2061869.05,
+        "target_revenue": 2369939.05,
+        "revenue_variance": -308070,
+        "target_attainment_pct": 87,
+        "actual_profit": 1012858.66,
+        "margin_pct": 49.12
+      }
+    ]
+  },
+  "Q9": {
+    "title": "Sales Channel Performance & Fulfillment Speed",
+    "rows": [
+      {
+        "sales_channel": "Direct Sales",
+        "orders": 1621,
+        "net_revenue": 6750309.68,
+        "gross_profit": 3425604.01,
+        "margin_pct": 50.75,
+        "avg_fulfillment_days": 4,
+        "avg_order_value": 4164.29
+      },
+      {
+        "sales_channel": "Online Portal",
+        "orders": 1841,
+        "net_revenue": 5121217.8,
+        "gross_profit": 2639627.43,
+        "margin_pct": 51.54,
+        "avg_fulfillment_days": 2.51,
+        "avg_order_value": 2781.76
+      },
+      {
+        "sales_channel": "Partner Channel",
+        "orders": 810,
+        "net_revenue": 3612478.31,
+        "gross_profit": 1809635.33,
+        "margin_pct": 50.09,
+        "avg_fulfillment_days": 3.95,
+        "avg_order_value": 4459.85
+      },
+      {
+        "sales_channel": "Retail Store",
+        "orders": 739,
+        "net_revenue": 1587404.91,
+        "gross_profit": 808177.9,
+        "margin_pct": 50.91,
+        "avg_fulfillment_days": 0,
+        "avg_order_value": 2148.04
+      }
+    ]
+  },
+  "Q10": {
+    "title": "Discount Band Impact on Margin & Order Volume",
+    "rows": [
+      {
+        "discount_band": "0% (Full Price)",
+        "order_lines": 4615,
+        "net_revenue": 8094328,
+        "gross_profit": 4420152.72,
+        "margin_pct": 54.61
+      },
+      {
+        "discount_band": "1-10% (Standard)",
+        "order_lines": 3275,
+        "net_revenue": 5297662.1,
+        "gross_profit": 2698079.72,
+        "margin_pct": 50.93
+      },
+      {
+        "discount_band": "11-15% (Promotional)",
+        "order_lines": 1440,
+        "net_revenue": 1957567.82,
+        "gross_profit": 836903.46,
+        "margin_pct": 42.75
+      },
+      {
+        "discount_band": "16%+ (Deep Discount)",
+        "order_lines": 1201,
+        "net_revenue": 1721852.78,
+        "gross_profit": 727908.77,
+        "margin_pct": 42.27
+      }
+    ]
+  }
+}

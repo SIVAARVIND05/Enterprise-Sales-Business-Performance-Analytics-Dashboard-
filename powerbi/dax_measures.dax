@@ -1,0 +1,182 @@
+// ============================================================================
+// NovaMart Enterprise Retail - Power BI DAX Measures Library
+// Model: Star Schema (fact_sales_orders, fact_sales_targets, dim_date,
+//        dim_customers, dim_products, dim_regions)
+// Note: Recognized sales filter order_status IN {"Delivered", "Shipped"}
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 01. Core Revenue, Cost & Profit
+// ----------------------------------------------------------------------------
+
+Gross Revenue =
+CALCULATE(
+    SUM(fact_sales_orders[gross_revenue]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Total Discounts =
+CALCULATE(
+    SUM(fact_sales_orders[discount_amount]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Net Revenue =
+CALCULATE(
+    SUM(fact_sales_orders[net_revenue]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Total COGS =
+CALCULATE(
+    SUM(fact_sales_orders[cogs]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Gross Profit =
+CALCULATE(
+    SUM(fact_sales_orders[gross_profit]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Gross Margin % =
+DIVIDE([Gross Profit], [Net Revenue], 0)
+
+Average Discount % =
+CALCULATE(
+    AVERAGE(fact_sales_orders[discount_pct]) / 100,
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+// ----------------------------------------------------------------------------
+// 02. Order & Customer KPIs
+// ----------------------------------------------------------------------------
+
+Total Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales_orders[order_id]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+All Submitted Orders =
+DISTINCTCOUNT(fact_sales_orders[order_id])
+
+Units Sold =
+CALCULATE(
+    SUM(fact_sales_orders[quantity]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Average Order Value (AOV) =
+DIVIDE([Net Revenue], [Total Orders], 0)
+
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales_orders[customer_id]),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+Customer Lifetime Value (Avg) =
+DIVIDE([Net Revenue], [Active Customers], 0)
+
+Orders Per Customer =
+DIVIDE([Total Orders], [Active Customers], 0)
+
+Returned Orders =
+CALCULATE(
+    DISTINCTCOUNT(fact_sales_orders[order_id]),
+    fact_sales_orders[order_status] = "Returned"
+)
+
+Return Rate % =
+DIVIDE([Returned Orders], [All Submitted Orders], 0)
+
+Avg Fulfillment Days =
+CALCULATE(
+    AVERAGEX(
+        fact_sales_orders,
+        DATEDIFF(fact_sales_orders[order_date], fact_sales_orders[ship_date], DAY)
+    ),
+    fact_sales_orders[order_status] IN {"Delivered", "Shipped"}
+)
+
+// ----------------------------------------------------------------------------
+// 03. Time Intelligence (YoY, MoM, YTD, Rolling 3M)
+// ----------------------------------------------------------------------------
+
+Net Revenue YTD =
+TOTALYTD([Net Revenue], dim_date[full_date])
+
+Net Revenue PY =
+CALCULATE([Net Revenue], SAMEPERIODLASTYEAR(dim_date[full_date]))
+
+YoY Revenue Growth $ =
+[Net Revenue] - [Net Revenue PY]
+
+YoY Revenue Growth % =
+DIVIDE([Net Revenue] - [Net Revenue PY], [Net Revenue PY], BLANK())
+
+Net Revenue PM =
+CALCULATE([Net Revenue], PREVIOUSMONTH(dim_date[full_date]))
+
+MoM Revenue Growth % =
+DIVIDE([Net Revenue] - [Net Revenue PM], [Net Revenue PM], BLANK())
+
+Rolling 3M Revenue =
+CALCULATE(
+    [Net Revenue],
+    DATESINPERIOD(dim_date[full_date], LASTDATE(dim_date[full_date]), -3, MONTH)
+)
+
+// ----------------------------------------------------------------------------
+// 04. Targets, Variance & Attainment (Safe Star-Schema via TREATAS)
+// ----------------------------------------------------------------------------
+
+Target Revenue =
+CALCULATE(
+    SUM(fact_sales_targets[target_revenue]),
+    TREATAS(VALUES(dim_date[year_month]), fact_sales_targets[year_month]),
+    TREATAS(VALUES(dim_products[category]), fact_sales_targets[category])
+)
+
+Target Profit =
+CALCULATE(
+    SUM(fact_sales_targets[target_profit]),
+    TREATAS(VALUES(dim_date[year_month]), fact_sales_targets[year_month]),
+    TREATAS(VALUES(dim_products[category]), fact_sales_targets[category])
+)
+
+Revenue Variance $ =
+[Net Revenue] - [Target Revenue]
+
+Target Attainment % =
+DIVIDE([Net Revenue], [Target Revenue], 0)
+
+Target Status Color =
+SWITCH(
+    TRUE(),
+    [Target Attainment %] >= 1.05, "#10B981", // Exceeding Target
+    [Target Attainment %] >= 0.95, "#2563EB", // On Track
+    "#EF4444"                                  // Below Target
+)
+
+// ----------------------------------------------------------------------------
+// 05. Ranking & Dynamic Titles
+// ----------------------------------------------------------------------------
+
+Product Revenue Rank =
+RANKX(
+    ALLSELECTED(dim_products[product_name]),
+    [Net Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Dynamic Dashboard Subtitle =
+VAR SelectedYear =
+    IF(HASONEVALUE(dim_date[year]), FORMAT(SELECTEDVALUE(dim_date[year]), "0"), "2024-2026")
+VAR SelectedRegion =
+    IF(HASONEVALUE(dim_regions[region_name]), SELECTEDVALUE(dim_regions[region_name]), "All Regions")
+RETURN
+"Performance Scope: " & SelectedYear & " | Region: " & SelectedRegion & " | Recognized Orders Only"

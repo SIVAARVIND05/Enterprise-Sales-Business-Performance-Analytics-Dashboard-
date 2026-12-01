@@ -1,0 +1,45 @@
+{
+  "id": "Q1",
+  "title": "Executive KPI Summary (Overall & By Year)",
+  "rows": [
+    {
+      "year": 2024,
+      "total_orders": 1363,
+      "active_customers": 372,
+      "units_sold": 10811,
+      "gross_revenue": 4965042,
+      "total_discounts": 324295.52,
+      "net_revenue": 4640746.48,
+      "gross_profit": 2362620.7,
+      "profit_margin_pct": 50.91,
+      "avg_order_value": 3404.8,
+      "return_rate_pct": 5.14
+    },
+    {
+      "year": 2025,
+      "total_orders": 1787,
+      "active_customers": 460,
+      "units_sold": 14102,
+      "gross_revenue": 6659194,
+      "total_discounts": 425721.96,
+      "net_revenue": 6233472.04,
+      "gross_profit": 3161390.33,
+      "profit_margin_pct": 50.72,
+      "avg_order_value": 3488.23,
+      "return_rate_pct": 4.62
+    },
+    {
+      "year": 2026,
+      "total_orders": 1861,
+      "active_customers": 504,
+      "units_sold": 14452,
+      "gross_revenue": 6618095,
+      "total_discounts": 420902.82,
+      "net_revenue": 6197192.18,
+      "gross_profit": 3159033.64,
+      "profit_margin_pct": 50.98,
+      "avg_order_value": 3330.03,
+      "return_rate_pct": 4.34
+    }
+  ]
+}

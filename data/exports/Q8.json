@@ -1,0 +1,54 @@
+{
+  "id": "Q8",
+  "title": "Regional Performance vs Sales Targets (Actual vs Target Variance & Attainment %)",
+  "rows": [
+    {
+      "region_name": "North America",
+      "regional_director": "Sarah Jenkins",
+      "orders": 1909,
+      "customers": 204,
+      "actual_revenue": 6660396.9,
+      "target_revenue": 6549440.93,
+      "revenue_variance": 110955.97,
+      "target_attainment_pct": 101.69,
+      "actual_profit": 3410988.96,
+      "margin_pct": 51.21
+    },
+    {
+      "region_name": "EMEA",
+      "regional_director": "Marcus Vance",
+      "orders": 1368,
+      "customers": 136,
+      "actual_revenue": 4233010.7,
+      "target_revenue": 4158581.96,
+      "revenue_variance": 74428.74,
+      "target_attainment_pct": 101.79,
+      "actual_profit": 2166312.59,
+      "margin_pct": 51.18
+    },
+    {
+      "region_name": "APAC",
+      "regional_director": "Priya Nair",
+      "orders": 1120,
+      "customers": 111,
+      "actual_revenue": 4116134.05,
+      "target_revenue": 3670779.1,
+      "revenue_variance": 445354.95,
+      "target_attainment_pct": 112.13,
+      "actual_profit": 2092884.46,
+      "margin_pct": 50.85
+    },
+    {
+      "region_name": "LATAM",
+      "regional_director": "Carlos Mendez",
+      "orders": 614,
+      "customers": 65,
+      "actual_revenue": 2061869.05,
+      "target_revenue": 2369939.05,
+      "revenue_variance": -308070,
+      "target_attainment_pct": 87,
+      "actual_profit": 1012858.66,
+      "margin_pct": 49.12
+    }
+  ]
+}

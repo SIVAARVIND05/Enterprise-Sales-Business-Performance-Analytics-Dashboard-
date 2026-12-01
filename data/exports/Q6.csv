@@ -1,0 +1,6 @@
+rfm_tier,customer_count,customer_share_pct,avg_recency_days,avg_orders,total_revenue,revenue_share_pct,avg_customer_revenue
+Champions,107,20.74,21.4,13.6,5811897.79,34.04,54316.8
+Loyal Accounts,133,25.78,100.3,13,5247454.38,30.74,39454.54
+Needs Re-engagement,143,27.71,119,6.4,2870488.07,16.81,20073.34
+At-Risk High Value,40,7.75,153.9,7.5,1750616.6,10.25,43765.42
+Promising / Recent,93,18.02,23.4,6.6,1390953.86,8.15,14956.49

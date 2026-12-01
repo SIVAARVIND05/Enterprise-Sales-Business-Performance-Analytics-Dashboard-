@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,loyalty_tier,region_name,order_frequency,recency_days,lifetime_revenue,lifetime_profit,rfm_tier
+CUST-1194,Meridian Health #194,Enterprise,Gold,LATAM,16,147,145577.57,71662.66,Loyal Accounts
+CUST-1441,Meridian Retail #441,Enterprise,Gold,APAC,17,43,137539.21,66273.42,Champions
+CUST-1121,Horizon Systems #121,Enterprise,Gold,North America,19,9,135889.71,70165.26,Champions
+CUST-1040,Beacon Group #040,Enterprise,Platinum,LATAM,12,206,124961.91,56636.84,Loyal Accounts
+CUST-1089,Vertex Health #089,Enterprise,Gold,APAC,19,130,122012.44,62048.83,Loyal Accounts
+CUST-1084,Catalyst Holdings #084,Enterprise,Platinum,North America,13,13,120897.45,58511.18,Champions
+CUST-1506,Vector Health #506,Enterprise,Platinum,North America,15,17,116727.03,65754.94,Champions
+CUST-1415,Beacon Retail #415,Enterprise,Gold,APAC,10,41,113240.11,49499.73,Champions
+CUST-1275,Vector Retail #275,Enterprise,Gold,North America,14,8,108311.47,52058.89,Champions
+CUST-1176,Solstice Logistics #176,Enterprise,Platinum,North America,16,156,108253.37,69834.48,Loyal Accounts

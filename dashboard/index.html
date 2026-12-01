@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaMart Enterprise Sales Business Performance Analytics Dashboard</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --navy: #1e3a8a;
+      --blue: #2563eb;
+      --sky: #0ea5e9;
+      --emerald: #10b981;
+      --amber: #f59e0b;
+      --rose: #ef4444;
+      --indigo: #6366f1;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #fff;
+      padding: 16px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.2);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .brand h1 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { font-size: 0.8rem; color: #cbd5e1; margin-top: 2px; }
+    .nav-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .tab-btn {
+      background: rgba(255,255,255,0.12);
+      color: #e2e8f0;
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab-btn:hover { background: rgba(255,255,255,0.22); color: #fff; }
+    .tab-btn.active { background: #ffffff; color: #1e3a8a; border-color: #ffffff; }
+
+    .container { max-width: 1440px; margin: 0 auto; padding: 20px 24px 44px; }
+
+    .slicer-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: flex-end;
+      box-shadow: var(--shadow);
+    }
+    .slicer { display: flex; flex-direction: column; gap: 4px; min-width: 145px; flex: 1; }
+    .slicer label { font-size: 0.71rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .slicer select {
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.85rem;
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 500;
+    }
+    .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .reset-btn, .export-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.83rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .reset-btn { background: #eff6ff; color: var(--navy); }
+    .reset-btn:hover { background: #dbeafe; }
+    .export-btn { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
+    .export-btn:hover { background: #d1fae5; }
+    .mini-export {
+      padding: 4px 10px;
+      font-size: 0.74rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--navy);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .mini-export:hover { background: #eff6ff; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      border-top: 3px solid var(--blue);
+    }
+    .kpi-card.emerald { border-top-color: var(--emerald); }
+    .kpi-card.indigo { border-top-color: var(--indigo); }
+    .kpi-card.amber { border-top-color: var(--amber); }
+    .kpi-card.sky { border-top-color: var(--sky); }
+    .kpi-label { font-size: 0.75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.62rem; font-weight: 800; color: var(--text); margin: 6px 0 4px; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 0.78rem; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
+    .badge-good { background: #d1fae5; color: #065f46; }
+    .badge-warn { background: #fef3c7; color: #92400e; }
+    .badge-bad { background: #fee2e2; color: #991b1b; }
+    .badge-info { background: #dbeafe; color: #1e40af; }
+
+    .grid-2 { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; margin-bottom: 16px; }
+    .grid-equal { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+    @media (max-width: 980px) { .grid-2, .grid-equal { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) {
+      header { padding: 14px 16px; }
+      .container { padding: 14px 12px 32px; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px; gap: 10px; }
+    .card-title { font-size: 1rem; font-weight: 700; color: var(--text); }
+    .card-subtitle { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+
+    .chart-box { width: 100%; overflow-x: auto; position: relative; }
+    svg text { font-family: 'Segoe UI', system-ui, sans-serif; }
+
+    .bar-list { display: flex; flex-direction: column; gap: 11px; }
+    .bar-row { display: flex; flex-direction: column; gap: 4px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 0.83rem; font-weight: 600; gap: 8px; }
+    .bar-track { height: 10px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.83rem; }
+    th {
+      text-align: left;
+      padding: 9px 10px;
+      background: var(--surface-alt);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 9px 10px; border-bottom: 1px solid #f1f5f9; }
+    tr:hover td { background: #f8fafc; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .donut-wrap { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; justify-content: center; }
+    .legend { display: flex; flex-direction: column; gap: 9px; min-width: 190px; }
+    .legend-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 0.83rem; }
+    .legend-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; margin-right: 7px; }
+
+    .page { display: none; }
+    .page.active { display: block; }
+
+    .note-banner {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.82rem;
+      margin-bottom: 16px;
+    }
+
+    .tooltip {
+      position: fixed;
+      pointer-events: none;
+      background: #0f172a;
+      color: #fff;
+      padding: 8px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.22);
+      z-index: 999;
+      display: none;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+      padding: 18px 12px 28px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>NovaMart Enterprise Sales Analytics Dashboard</h1>
+      <p id="scopeSubtitle">SQLite Star Schema + DAX/Power BI Metrics | Jan 2024 – Nov 2026</p>
+    </div>
+    <nav class="nav-tabs" aria-label="Dashboard pages">
+      <button class="tab-btn active" data-page="exec">Executive Overview</button>
+      <button class="tab-btn" data-page="products">Product &amp; Margin</button>
+      <button class="tab-btn" data-page="customers">Customer &amp; RFM</button>
+      <button class="tab-btn" data-page="regions">Regional &amp; Targets</button>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- Global Interactive Slicers -->
+    <section class="slicer-bar" aria-label="Global dashboard filters">
+      <div class="slicer">
+        <label for="fYear">Fiscal / Calendar Year</label>
+        <select id="fYear">
+          <option value="ALL">All Years (2024–2026)</option>
+          <option value="2024">2024</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026 (Jan–Nov)</option>
+        </select>
+      </div>
+      <div class="slicer">
+        <label for="fRegion">Region</label>
+        <select id="fRegion"><option value="ALL">All Regions</option></select>
+      </div>
+      <div class="slicer">
+        <label for="fSegment">Customer Segment</label>
+        <select id="fSegment"><option value="ALL">All Segments</option></select>
+      </div>
+      <div class="slicer">
+        <label for="fCategory">Product Category</label>
+        <select id="fCategory"><option value="ALL">All Categories</option></select>
+      </div>
+      <div class="slicer">
+        <label for="fChannel">Sales Channel</label>
+        <select id="fChannel"><option value="ALL">All Channels</option></select>
+      </div>
+      <div class="btn-group">
+        <button class="reset-btn" id="resetFilters">Reset Slicers</button>
+        <button class="export-btn" id="exportFilteredBtn">Export Filtered CSV</button>
+      </div>
+    </section>
+
+    <!-- PAGE 1: EXECUTIVE OVERVIEW -->
+    <div id="page-exec" class="page active">
+      <div class="kpi-grid" id="execKpis"></div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Monthly Net Revenue vs Target Trend</div>
+              <div class="card-subtitle">Recognized sales (Delivered + Shipped) with target benchmark line</div>
+            </div>
+            <button class="mini-export" id="exportMonthlyBtn">CSV</button>
+          </div>
+          <div class="chart-box" id="monthlyTrendChart"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Revenue Mix by Category</div>
+              <div class="card-subtitle">Share of net revenue &amp; margin profile</div>
+            </div>
+          </div>
+          <div id="categoryDonut"></div>
+        </div>
+      </div>
+
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Sales Channel Performance</div>
+              <div class="card-subtitle">Net revenue, margin % &amp; average fulfillment days</div>
+            </div>
+          </div>
+          <div class="bar-list" id="channelBars"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Order Status Summary</div>
+              <div class="card-subtitle">Distinct orders &amp; order value by fulfillment status</div>
+            </div>
+          </div>
+          <div id="orderStatusTable"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 2: PRODUCT & MARGIN -->
+    <div id="page-products" class="page">
+      <div class="note-banner">
+        <strong>SQL Product Diagnostics:</strong> Product rankings and margin/return alerts reflect verified SQL audit across all 34 SKUs (<code>vw_sales_enriched</code>). Category slicer filters the SKU diagnostic table below.
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Top 10 Products by Net Revenue</div>
+              <div class="card-subtitle">Ranked by recognized net revenue across 2024–2026</div>
+            </div>
+          </div>
+          <div class="bar-list" id="topProductsBars"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Discount Band Margin Erosion</div>
+              <div class="card-subtitle">Live impact of promotional discounting on gross margin %</div>
+            </div>
+          </div>
+          <div id="discountImpactBars" class="bar-list"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Complete SKU Portfolio &amp; Margin/Return Diagnostics (34 SKUs)</div>
+            <div class="card-subtitle">Automated risk flags highlight low-margin clearance items (&lt;25% margin) and elevated return rates (&gt;6.5%)</div>
+          </div>
+          <button class="mini-export" id="exportProductsBtn">Export SKUs CSV</button>
+        </div>
+        <div style="overflow-x:auto" id="productMatrixTable"></div>
+      </div>
+    </div>
+
+    <!-- PAGE 3: CUSTOMER & RFM -->
+    <div id="page-customers" class="page">
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Customer Segment Behavior</div>
+              <div class="card-subtitle">Filtered revenue, distinct orders, active customers &amp; AOV</div>
+            </div>
+          </div>
+          <div id="segmentTable"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">RFM Tier Value Concentration</div>
+              <div class="card-subtitle">Recency, Frequency &amp; Monetary segmentation (SQL <code>vw_customer_rfm</code>)</div>
+            </div>
+          </div>
+          <div class="bar-list" id="rfmBars"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <div class="card-title">Top 10 Enterprise Accounts by Lifetime Value</div>
+            <div class="card-subtitle">Highest lifetime net revenue accounts and their RFM classification</div>
+          </div>
+          <button class="mini-export" id="exportCustomersBtn">Export Top Accounts CSV</button>
+        </div>
+        <div style="overflow-x:auto" id="topCustomersTable"></div>
+      </div>
+    </div>
+
+    <!-- PAGE 4: REGIONAL & TARGETS -->
+    <div id="page-regions" class="page">
+      <div class="kpi-grid" id="regionCards"></div>
+
+      <div class="grid-equal">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Regional Actual vs Target Attainment</div>
+              <div class="card-subtitle">Filtered by current Year &amp; Category slicers</div>
+            </div>
+            <button class="mini-export" id="exportRegionsBtn">Export Regions CSV</button>
+          </div>
+          <div id="regionVarianceTable"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <div class="card-title">Quarterly Revenue Trajectory by Region</div>
+              <div class="card-subtitle">Quarterly performance comparison</div>
+            </div>
+          </div>
+          <div id="quarterlyRegionTable" style="max-height:360px;overflow-y:auto"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    NovaMart Enterprise Sales Analytics Dashboard &middot; Offline Interactive BI Build &middot; Reconciled with SQLite Star Schema (<code>enterprise_sales.db</code>)
+  </footer>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script src="./dashboard_data.js"></script>
+  <script>
+    const DATA = window.ENTERPRISE_SALES_DATA;
+    const D = DATA.dict;
+    const COLORS = ['#1e40af', '#0ea5e9', '#10b981', '#f59e0b', '#6366f1', '#ef4444'];
+
+    // Decode compact tuples into lightweight row objects once on startup
+    // [year, ymIdx, qIdx, regIdx, segIdx, catIdx, chIdx, stIdx, ordIdx, custIdx, qty, netRev, grossProf, discPct, days]
+    const ALL_LINES = DATA.lines.map((t) => ({
+      year: t[0],
+      year_month: D.yearMonths[t[1]],
+      quarter_label: D.quarters[t[2]],
+      region_name: D.regions[t[3]],
+      segment: D.segments[t[4]],
+      category: D.categories[t[5]],
+      sales_channel: D.channels[t[6]],
+      order_status: D.statuses[t[7]],
+      order_id: D.orders[t[8]],
+      customer_id: D.customers[t[9]],
+      quantity: t[10],
+      net_revenue: t[11],
+      gross_profit: t[12],
+      discount_pct: t[13],
+      fulfillment_days: t[14]
+    }));
+
+    const fmt$ = (v) => '$' + Number(v || 0).toLocaleString('en-US', { maximumFractionDigits: 0 });
+    const fmt$2 = (v) => '$' + Number(v || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const fmtInt = (v) => Number(v || 0).toLocaleString('en-US');
+    const fmtPct = (v) => Number(v || 0).toFixed(2) + '%';
+
+    // Populate Slicers
+    const fillSelect = (id, values) => {
+      const el = document.getElementById(id);
+      values.forEach((v) => {
+        const opt = document.createElement('option');
+        opt.value = v;
+        opt.textContent = v;
+        el.appendChild(opt);
+      });
+    };
+    fillSelect('fRegion', D.regions);
+    fillSelect('fSegment', D.segments);
+    fillSelect('fCategory', D.categories);
+    fillSelect('fChannel', D.channels);
+
+    // Tab Navigation + URL Hash Deep-Linking
+    function activateTab(pageName) {
+      const btn = document.querySelector(`.tab-btn[data-page="${pageName}"]`);
+      const page = document.getElementById('page-' + pageName);
+      if (!btn || !page) return;
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+      document.querySelectorAll('.page').forEach((p) => p.classList.remove('active'));
+      btn.classList.add('active');
+      page.classList.add('active');
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activateTab(btn.dataset.page);
+        if (history.replaceState) history.replaceState(null, '', '#' + btn.dataset.page);
+      });
+    });
+
+    const initialHash = location.hash.replace('#', '');
+    if (['exec', 'products', 'customers', 'regions'].includes(initialHash)) {
+      activateTab(initialHash);
+    }
+
+    const urlParams = new URLSearchParams(location.search);
+    if (urlParams.get('year')) document.getElementById('fYear').value = urlParams.get('year');
+    if (urlParams.get('region')) document.getElementById('fRegion').value = urlParams.get('region');
+    if (urlParams.get('segment')) document.getElementById('fSegment').value = urlParams.get('segment');
+    if (urlParams.get('category')) document.getElementById('fCategory').value = urlParams.get('category');
+    if (urlParams.get('channel')) document.getElementById('fChannel').value = urlParams.get('channel');
+
+    function getFilters() {
+      return {
+        year: document.getElementById('fYear').value,
+        region: document.getElementById('fRegion').value,
+        segment: document.getElementById('fSegment').value,
+        category: document.getElementById('fCategory').value,
+        channel: document.getElementById('fChannel').value
+      };
+    }
+
+    ['fYear', 'fRegion', 'fSegment', 'fCategory', 'fChannel'].forEach((id) => {
+      document.getElementById(id).addEventListener('change', renderAll);
+    });
+
+    document.getElementById('resetFilters').addEventListener('click', () => {
+      ['fYear', 'fRegion', 'fSegment', 'fCategory', 'fChannel'].forEach((id) => {
+        document.getElementById(id).value = 'ALL';
+      });
+      renderAll();
+    });
+
+    function downloadCsv(filename, headers, rows) {
+      const esc = (val) => {
+        const s = String(val ?? '');
+        return s.includes(',') || s.includes('"') || s.includes('\n') ? '"' + s.replace(/"/g, '""') + '"' : s;
+      };
+      const csv = [headers.join(','), ...rows.map((r) => headers.map((h) => esc(r[h])).join(','))].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function filterLines(f) {
+      return ALL_LINES.filter((r) =>
+        (f.year === 'ALL' || String(r.year) === f.year) &&
+        (f.region === 'ALL' || r.region_name === f.region) &&
+        (f.segment === 'ALL' || r.segment === f.segment) &&
+        (f.category === 'ALL' || r.category === f.category) &&
+        (f.channel === 'ALL' || r.sales_channel === f.channel)
+      );
+    }
+
+    function filterTargets(f) {
+      return DATA.targets.filter((t) =>
+        (f.year === 'ALL' || String(t.year) === f.year) &&
+        (f.region === 'ALL' || t.region_name === f.region) &&
+        (f.category === 'ALL' || t.category === f.category)
+      );
+    }
+
+    let currentState = { rows: [], recognized: [], targets: [], monthlyExport: [], regionExport: [] };
+
+    function renderAll() {
+      const f = getFilters();
+      const rows = filterLines(f);
+      const recognized = rows.filter((r) => r.order_status === 'Delivered' || r.order_status === 'Shipped');
+      const targets = filterTargets(f);
+      currentState = { rows, recognized, targets, monthlyExport: [], regionExport: [] };
+
+      const scopeParts = [
+        f.year === 'ALL' ? '2024–2026' : f.year,
+        f.region === 'ALL' ? 'All Regions' : f.region,
+        f.segment === 'ALL' ? 'All Segments' : f.segment,
+        f.category === 'ALL' ? 'All Categories' : f.category,
+        f.channel === 'ALL' ? 'All Channels' : f.channel
+      ];
+      document.getElementById('scopeSubtitle').textContent = 'Scope: ' + scopeParts.join(' | ');
+
+      // Exact distinct order & customer counts (zero cross-category double counting)
+      const netRev = recognized.reduce((s, r) => s + r.net_revenue, 0);
+      const grossProf = recognized.reduce((s, r) => s + r.gross_profit, 0);
+      const orderSet = new Set(recognized.map((r) => r.order_id));
+      const custSet = new Set(recognized.map((r) => r.customer_id));
+      const allOrderSet = new Set(rows.map((r) => r.order_id));
+      const retOrderSet = new Set(rows.filter((r) => r.order_status === 'Returned').map((r) => r.order_id));
+      const units = recognized.reduce((s, r) => s + r.quantity, 0);
+      const targetRev = targets.reduce((s, t) => s + t.target_revenue, 0);
+
+      const orders = orderSet.size;
+      const customers = custSet.size;
+      const marginPct = netRev > 0 ? (grossProf / netRev) * 100 : 0;
+      const aov = orders > 0 ? netRev / orders : 0;
+      const attainPct = targetRev > 0 ? (netRev / targetRev) * 100 : 0;
+      const returnRate = allOrderSet.size > 0 ? (retOrderSet.size / allOrderSet.size) * 100 : 0;
+      const targetDisabled = f.segment !== 'ALL' || f.channel !== 'ALL';
+
+      document.getElementById('execKpis').innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Recognized Net Revenue</div>
+          <div class="kpi-value">${fmt$2(netRev)}</div>
+          <div class="kpi-sub"><span class="badge badge-info">${fmtInt(units)} units</span><span>${fmtInt(customers)} active accounts</span></div>
+        </div>
+        <div class="kpi-card emerald">
+          <div class="kpi-label">Gross Profit &amp; Margin</div>
+          <div class="kpi-value">${fmt$2(grossProf)}</div>
+          <div class="kpi-sub"><span class="badge badge-good">${fmtPct(marginPct)} Gross Margin</span></div>
+        </div>
+        <div class="kpi-card indigo">
+          <div class="kpi-label">Recognized Orders</div>
+          <div class="kpi-value">${fmtInt(orders)}</div>
+          <div class="kpi-sub">Return Rate: <span class="badge ${returnRate > 5 ? 'badge-warn' : 'badge-good'}">${fmtPct(returnRate)}</span></div>
+        </div>
+        <div class="kpi-card sky">
+          <div class="kpi-label">Average Order Value</div>
+          <div class="kpi-value">${fmt$2(aov)}</div>
+          <div class="kpi-sub">Across ${fmtInt(orders)} distinct orders</div>
+        </div>
+        <div class="kpi-card amber">
+          <div class="kpi-label">Target Attainment</div>
+          <div class="kpi-value">${targetDisabled ? 'N/A' : fmtPct(attainPct)}</div>
+          <div class="kpi-sub">${targetDisabled ? 'Targets apply at Region/Category grain' : `Target: ${fmt$(targetRev)}`}</div>
+        </div>
+      `;
+
+      renderMonthlyChart(recognized, targets, targetDisabled);
+      renderCategoryDonut(recognized, netRev);
+      renderChannelBars(recognized);
+      renderOrderStatusTable(rows);
+      renderProductPage(recognized, f.category);
+      renderCustomerPage(recognized, netRev);
+      renderRegionalPage(recognized, targets, targetDisabled);
+    }
+
+    function renderMonthlyChart(recognized, targets, targetDisabled) {
+      const byMonth = new Map();
+      recognized.forEach((r) => {
+        const cur = byMonth.get(r.year_month) || { rev: 0, prof: 0, ord: new Set() };
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+        cur.ord.add(r.order_id);
+        byMonth.set(r.year_month, cur);
+      });
+      const tgtByMonth = new Map();
+      targets.forEach((t) => {
+        tgtByMonth.set(t.year_month, (tgtByMonth.get(t.year_month) || 0) + t.target_revenue);
+      });
+
+      const months = [...byMonth.keys()].sort();
+      currentState.monthlyExport = months.map((m) => {
+        const v = byMonth.get(m);
+        const t = tgtByMonth.get(m) || 0;
+        return {
+          year_month: m,
+          orders: v.ord.size,
+          net_revenue: v.rev.toFixed(2),
+          gross_profit: v.prof.toFixed(2),
+          target_revenue: targetDisabled ? 'N/A' : t.toFixed(2)
+        };
+      });
+
+      if (months.length === 0) {
+        document.getElementById('monthlyTrendChart').innerHTML = '<p style="color:#64748b;padding:24px">No data matches current filters.</p>';
+        return;
+      }
+
+      const W = 760, H = 260, padL = 56, padR = 16, padT = 18, padB = 34;
+      const chartW = W - padL - padR;
+      const chartH = H - padT - padB;
+      const maxVal = Math.max(
+        ...months.map((m) => Math.max(byMonth.get(m).rev || 0, targetDisabled ? 0 : (tgtByMonth.get(m) || 0))),
+        1000
+      ) * 1.12;
+
+      const barW = Math.max(6, (chartW / months.length) * 0.62);
+      const step = chartW / months.length;
+
+      let svg = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}">`;
+      for (let i = 0; i <= 4; i++) {
+        const y = padT + (chartH / 4) * i;
+        const val = maxVal * (1 - i / 4);
+        svg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
+        svg += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#64748b">$${Math.round(val / 1000)}k</text>`;
+      }
+
+      const tgtPoints = [];
+      months.forEach((m, idx) => {
+        const rev = byMonth.get(m).rev || 0;
+        const tgt = tgtByMonth.get(m) || 0;
+        const x = padL + idx * step + (step - barW) / 2;
+        const bh = (rev / maxVal) * chartH;
+        const y = padT + chartH - bh;
+        const beat = !targetDisabled && rev >= tgt;
+        const fill = targetDisabled ? '#2563eb' : (beat ? '#10b981' : '#3b82f6');
+        svg += `<rect x="${x}" y="${y}" width="${barW}" height="${bh}" rx="3" fill="${fill}" class="svg-tip" data-tip="${m}: Actual ${fmt$(rev)}${targetDisabled ? '' : ' | Target ' + fmt$(tgt)}"/>`;
+
+        if (!targetDisabled) {
+          const ty = padT + chartH - (tgt / maxVal) * chartH;
+          tgtPoints.push(`${padL + idx * step + step / 2},${ty}`);
+        }
+        if (idx === 0 || idx === months.length - 1 || idx % Math.ceil(months.length / 8) === 0) {
+          svg += `<text x="${padL + idx * step + step / 2}" y="${H - 10}" text-anchor="middle" font-size="10" fill="#64748b">${m}</text>`;
+        }
+      });
+
+      if (!targetDisabled && tgtPoints.length > 1) {
+        svg += `<polyline fill="none" stroke="#f59e0b" stroke-width="2.3" points="${tgtPoints.join(' ')}"/>`;
+      }
+      svg += `</svg>`;
+      if (!targetDisabled) {
+        svg += `<div style="display:flex;gap:16px;font-size:0.76rem;color:#64748b;margin-top:4px;">
+          <span><span class="legend-dot" style="background:#10b981"></span>Beat Target</span>
+          <span><span class="legend-dot" style="background:#3b82f6"></span>Below Target</span>
+          <span><span class="legend-dot" style="background:#f59e0b"></span>Target Benchmark</span>
+        </div>`;
+      }
+      document.getElementById('monthlyTrendChart').innerHTML = svg;
+      bindTooltips();
+    }
+
+    function renderCategoryDonut(recognized, totalRev) {
+      const map = new Map();
+      recognized.forEach((r) => {
+        const cur = map.get(r.category) || { rev: 0, prof: 0 };
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+        map.set(r.category, cur);
+      });
+      const items = [...map.entries()].sort((a, b) => b[1].rev - a[1].rev);
+      const R = 64, C = 2 * Math.PI * R;
+      let offset = 0;
+      let circles = '';
+      let legend = '';
+
+      items.forEach(([cat, val], idx) => {
+        const pct = totalRev > 0 ? val.rev / totalRev : 0;
+        const dash = pct * C;
+        const color = COLORS[idx % COLORS.length];
+        circles += `<circle cx="90" cy="90" r="${R}" fill="transparent" stroke="${color}" stroke-width="24" stroke-dasharray="${dash} ${C - dash}" stroke-dashoffset="${-offset}" class="svg-tip" data-tip="${cat}: ${fmt$(val.rev)} (${(pct * 100).toFixed(1)}%)"/>`;
+        offset += dash;
+        const margin = val.rev > 0 ? (val.prof / val.rev) * 100 : 0;
+        legend += `<div class="legend-item">
+          <span><span class="legend-dot" style="background:${color}"></span>${cat}</span>
+          <strong>${(pct * 100).toFixed(1)}% <span style="color:#64748b;font-weight:400">(${margin.toFixed(1)}% mgn)</span></strong>
+        </div>`;
+      });
+
+      document.getElementById('categoryDonut').innerHTML = `
+        <div class="donut-wrap">
+          <svg width="180" height="180" viewBox="0 0 180 180" style="transform:rotate(-90deg)">
+            <circle cx="90" cy="90" r="${R}" fill="transparent" stroke="#e2e8f0" stroke-width="24"/>
+            ${circles}
+          </svg>
+          <div class="legend">${legend}</div>
+        </div>`;
+      bindTooltips();
+    }
+
+    function renderChannelBars(recognized) {
+      const map = new Map();
+      recognized.forEach((r) => {
+        const cur = map.get(r.sales_channel) || { rev: 0, prof: 0, daysSum: 0, count: 0 };
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+        cur.daysSum += r.fulfillment_days;
+        cur.count += 1;
+        map.set(r.sales_channel, cur);
+      });
+      const items = [...map.entries()].sort((a, b) => b[1].rev - a[1].rev);
+      const max = items[0]?.[1].rev || 1;
+      document.getElementById('channelBars').innerHTML = items.map(([ch, v], i) => {
+        const margin = v.rev > 0 ? (v.prof / v.rev) * 100 : 0;
+        const avgDays = v.count > 0 ? (v.daysSum / v.count).toFixed(2) : '0.00';
+        return `<div class="bar-row">
+          <div class="bar-meta">
+            <span>${ch} <span style="color:#64748b;font-weight:400">(${avgDays}d ship)</span></span>
+            <span>${fmt$(v.rev)} · ${margin.toFixed(1)}% mgn</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(v.rev / max) * 100}%;background:${COLORS[i % COLORS.length]}"></div></div>
+        </div>`;
+      }).join('');
+    }
+
+    function renderOrderStatusTable(rows) {
+      const map = new Map();
+      const allSet = new Set();
+      rows.forEach((r) => {
+        allSet.add(r.order_id);
+        const cur = map.get(r.order_status) || { ord: new Set(), rev: 0 };
+        cur.ord.add(r.order_id);
+        cur.rev += r.net_revenue;
+        map.set(r.order_status, cur);
+      });
+      const totalOrders = allSet.size || 1;
+      const items = [...map.entries()].sort((a, b) => b[1].ord.size - a[1].ord.size);
+      document.getElementById('orderStatusTable').innerHTML = `
+        <table>
+          <thead><tr><th>Order Status</th><th class="num">Distinct Orders</th><th class="num">Share %</th><th class="num">Order Value</th></tr></thead>
+          <tbody>
+            ${items.map(([st, v]) => `<tr>
+              <td><span class="badge ${st === 'Delivered' ? 'badge-good' : st === 'Shipped' ? 'badge-info' : st === 'Returned' ? 'badge-warn' : 'badge-bad'}">${st}</span></td>
+              <td class="num">${fmtInt(v.ord.size)}</td>
+              <td class="num">${((v.ord.size / totalOrders) * 100).toFixed(2)}%</td>
+              <td class="num">${fmt$(v.rev)}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>`;
+    }
+
+    function renderProductPage(recognized, catFilter) {
+      const prods = DATA.queries.Q3.rows.filter((p) => catFilter === 'ALL' || p.category === catFilter);
+      const top10 = prods.slice(0, 10);
+      const maxRev = top10[0]?.net_revenue || 1;
+      document.getElementById('topProductsBars').innerHTML = top10.map((p, i) => `
+        <div class="bar-row">
+          <div class="bar-meta">
+            <span>#${p.revenue_rank} ${p.product_name}</span>
+            <span>${fmt$(p.net_revenue)} (${p.margin_pct}% mgn)</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(p.net_revenue / maxRev) * 100}%;background:${COLORS[i % COLORS.length]}"></div></div>
+        </div>
+      `).join('');
+
+      // Live filtered discount band breakdown from recognized lines
+      const bandOrder = ['0% (Full Price)', '1-10% (Standard)', '11-15% (Promotional)', '16%+ (Deep Discount)'];
+      const bMap = new Map(bandOrder.map((b) => [b, { lines: 0, rev: 0, prof: 0 }]));
+      recognized.forEach((r) => {
+        const band = r.discount_pct === 0 ? '0% (Full Price)'
+          : r.discount_pct <= 10 ? '1-10% (Standard)'
+          : r.discount_pct <= 15 ? '11-15% (Promotional)'
+          : '16%+ (Deep Discount)';
+        const cur = bMap.get(band);
+        cur.lines += 1;
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+      });
+      document.getElementById('discountImpactBars').innerHTML = bandOrder.map((b) => {
+        const v = bMap.get(b);
+        const mgn = v.rev > 0 ? (v.prof / v.rev) * 100 : 0;
+        const color = mgn >= 50 ? '#10b981' : mgn >= 45 ? '#f59e0b' : '#ef4444';
+        return `<div class="bar-row">
+          <div class="bar-meta">
+            <span>${b} (${fmtInt(v.lines)} lines)</span>
+            <span>${mgn.toFixed(2)}% Margin · ${fmt$(v.rev)}</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${mgn}%;background:${color}"></div></div>
+        </div>`;
+      }).join('');
+
+      document.getElementById('productMatrixTable').innerHTML = `
+        <table>
+          <thead><tr><th>Rank</th><th>Product</th><th>Category</th><th class="num">Units</th><th class="num">Net Revenue</th><th class="num">Gross Profit</th><th class="num">Margin %</th><th class="num">Avg Disc %</th><th class="num">Return %</th><th>Health</th></tr></thead>
+          <tbody>
+            ${prods.map((p) => {
+              const flag = p.margin_pct < 25 ? '<span class="badge badge-bad">Low Margin</span>'
+                : p.line_return_rate_pct > 6.5 ? '<span class="badge badge-warn">High Return</span>'
+                : '<span class="badge badge-good">Healthy</span>';
+              return `<tr>
+                <td>${p.revenue_rank}</td>
+                <td><strong>${p.product_name}</strong></td>
+                <td>${p.category}</td>
+                <td class="num">${fmtInt(p.units_sold)}</td>
+                <td class="num">${fmt$(p.net_revenue)}</td>
+                <td class="num">${fmt$(p.gross_profit)}</td>
+                <td class="num">${p.margin_pct.toFixed(2)}%</td>
+                <td class="num">${p.avg_discount_pct.toFixed(2)}%</td>
+                <td class="num">${p.line_return_rate_pct.toFixed(2)}%</td>
+                <td>${flag}</td>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>`;
+    }
+
+    function renderCustomerPage(recognized, totalRev) {
+      const segMap = new Map();
+      recognized.forEach((r) => {
+        const cur = segMap.get(r.segment) || { ord: new Set(), cust: new Set(), rev: 0, prof: 0 };
+        cur.ord.add(r.order_id);
+        cur.cust.add(r.customer_id);
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+        segMap.set(r.segment, cur);
+      });
+      const segs = [...segMap.entries()].sort((a, b) => b[1].rev - a[1].rev);
+      document.getElementById('segmentTable').innerHTML = `
+        <table>
+          <thead><tr><th>Segment</th><th class="num">Customers</th><th class="num">Orders</th><th class="num">Net Revenue</th><th class="num">Share %</th><th class="num">AOV</th><th class="num">Avg LTV</th></tr></thead>
+          <tbody>
+            ${segs.map(([s, v]) => `<tr>
+              <td><strong>${s}</strong></td>
+              <td class="num">${fmtInt(v.cust.size)}</td>
+              <td class="num">${fmtInt(v.ord.size)}</td>
+              <td class="num">${fmt$(v.rev)}</td>
+              <td class="num">${totalRev > 0 ? ((v.rev / totalRev) * 100).toFixed(1) : '0.0'}%</td>
+              <td class="num">${fmt$2(v.ord.size > 0 ? v.rev / v.ord.size : 0)}</td>
+              <td class="num">${fmt$2(v.cust.size > 0 ? v.rev / v.cust.size : 0)}</td>
+            </tr>`).join('')}
+          </tbody>
+        </table>`;
+
+      const rfm = DATA.queries.Q6.rows;
+      const maxRfm = Math.max(...rfm.map((x) => x.total_revenue), 1);
+      document.getElementById('rfmBars').innerHTML = rfm.map((t, i) => `
+        <div class="bar-row">
+          <div class="bar-meta">
+            <span>${t.rfm_tier} (${t.customer_count} accts · ${t.customer_share_pct}%)</span>
+            <span>${fmt$(t.total_revenue)} (${t.revenue_share_pct}% rev)</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${(t.total_revenue / maxRfm) * 100}%;background:${COLORS[i % COLORS.length]}"></div></div>
+        </div>
+      `).join('');
+
+      const topCust = DATA.queries.Q7.rows;
+      document.getElementById('topCustomersTable').innerHTML = `
+        <table>
+          <thead><tr><th>ID</th><th>Account Name</th><th>Segment</th><th>Tier</th><th>Region</th><th class="num">Orders</th><th class="num">Recency (d)</th><th class="num">Lifetime Revenue</th><th class="num">Lifetime Profit</th><th>RFM Segment</th></tr></thead>
+          <tbody>
+            ${topCust.map((c) => `<tr>
+              <td>${c.customer_id}</td>
+              <td><strong>${c.customer_name}</strong></td>
+              <td>${c.segment}</td>
+              <td>${c.loyalty_tier}</td>
+              <td>${c.region_name}</td>
+              <td class="num">${c.order_frequency}</td>
+              <td class="num">${c.recency_days}</td>
+              <td class="num">${fmt$(c.lifetime_revenue)}</td>
+              <td class="num">${fmt$(c.lifetime_profit)}</td>
+              <td><span class="badge badge-info">${c.rfm_tier}</span></td>
+            </tr>`).join('')}
+          </tbody>
+        </table>`;
+    }
+
+    function renderRegionalPage(recognized, targets, targetDisabled) {
+      const regMap = new Map();
+      recognized.forEach((r) => {
+        const cur = regMap.get(r.region_name) || { rev: 0, prof: 0, ord: new Set() };
+        cur.rev += r.net_revenue;
+        cur.prof += r.gross_profit;
+        cur.ord.add(r.order_id);
+        regMap.set(r.region_name, cur);
+      });
+      const tgtMap = new Map();
+      targets.forEach((t) => {
+        tgtMap.set(t.region_name, (tgtMap.get(t.region_name) || 0) + t.target_revenue);
+      });
+
+      const regions = ['North America', 'EMEA', 'APAC', 'LATAM'];
+      currentState.regionExport = regions.map((reg) => {
+        const act = regMap.get(reg) || { rev: 0, prof: 0, ord: new Set() };
+        const tgt = tgtMap.get(reg) || 0;
+        return {
+          region_name: reg,
+          orders: act.ord.size,
+          actual_revenue: act.rev.toFixed(2),
+          target_revenue: targetDisabled ? 'N/A' : tgt.toFixed(2),
+          variance: targetDisabled ? 'N/A' : (act.rev - tgt).toFixed(2),
+          attainment_pct: targetDisabled || !tgt ? 'N/A' : ((act.rev / tgt) * 100).toFixed(2),
+          margin_pct: act.rev ? ((act.prof / act.rev) * 100).toFixed(2) : '0.00'
+        };
+      });
+
+      document.getElementById('regionCards').innerHTML = regions.map((reg) => {
+        const act = regMap.get(reg) || { rev: 0, prof: 0, ord: new Set() };
+        const tgt = tgtMap.get(reg) || 0;
+        const att = tgt > 0 ? (act.rev / tgt) * 100 : 0;
+        const badgeCls = att >= 105 ? 'badge-good' : att >= 95 ? 'badge-info' : 'badge-bad';
+        return `<div class="kpi-card">
+          <div class="kpi-label">${reg}</div>
+          <div class="kpi-value">${fmt$(act.rev)}</div>
+          <div class="kpi-sub">${targetDisabled ? `${fmtInt(act.ord.size)} orders` : `<span class="badge ${badgeCls}">${att.toFixed(2)}% of ${fmt$(tgt)} target</span>`}</div>
+        </div>`;
+      }).join('');
+
+      document.getElementById('regionVarianceTable').innerHTML = `
+        <table>
+          <thead><tr><th>Region</th><th class="num">Actual Rev</th><th class="num">Target Rev</th><th class="num">Variance</th><th class="num">Attainment</th><th class="num">Margin %</th></tr></thead>
+          <tbody>
+            ${regions.map((reg) => {
+              const act = regMap.get(reg) || { rev: 0, prof: 0 };
+              const tgt = tgtMap.get(reg) || 0;
+              const diff = act.rev - tgt;
+              const att = tgt > 0 ? (act.rev / tgt) * 100 : 0;
+              const mgn = act.rev > 0 ? (act.prof / act.rev) * 100 : 0;
+              return `<tr>
+                <td><strong>${reg}</strong></td>
+                <td class="num">${fmt$(act.rev)}</td>
+                <td class="num">${targetDisabled ? 'N/A' : fmt$(tgt)}</td>
+                <td class="num" style="color:${diff >= 0 ? '#065f46' : '#991b1b'};font-weight:700">${targetDisabled ? 'N/A' : (diff >= 0 ? '+' : '') + fmt$(diff)}</td>
+                <td class="num">${targetDisabled ? 'N/A' : att.toFixed(2) + '%'}</td>
+                <td class="num">${mgn.toFixed(2)}%</td>
+              </tr>`;
+            }).join('')}
+          </tbody>
+        </table>`;
+
+      const qMap = new Map();
+      recognized.forEach((r) => {
+        const key = `${r.quarter_label}|${r.region_name}`;
+        qMap.set(key, (qMap.get(key) || 0) + r.net_revenue);
+      });
+      const quarters = [...new Set(recognized.map((r) => r.quarter_label))].sort((a, b) => {
+        const [qa, ya] = a.split(' ');
+        const [qb, yb] = b.split(' ');
+        return (ya + qa).localeCompare(yb + qb);
+      });
+      document.getElementById('quarterlyRegionTable').innerHTML = `
+        <table>
+          <thead><tr><th>Quarter</th>${regions.map((r) => `<th class="num">${r}</th>`).join('')}</tr></thead>
+          <tbody>
+            ${quarters.map((q) => `<tr>
+              <td><strong>${q}</strong></td>
+              ${regions.map((reg) => `<td class="num">${fmt$(qMap.get(`${q}|${reg}`) || 0)}</td>`).join('')}
+            </tr>`).join('')}
+          </tbody>
+        </table>`;
+    }
+
+    // Export Buttons
+    document.getElementById('exportFilteredBtn').addEventListener('click', () => {
+      const headers = ['order_id', 'year', 'quarter_label', 'year_month', 'region_name', 'segment', 'category', 'sales_channel', 'order_status', 'customer_id', 'quantity', 'discount_pct', 'net_revenue', 'gross_profit', 'fulfillment_days'];
+      downloadCsv('novamart_filtered_sales.csv', headers, currentState.rows);
+    });
+    document.getElementById('exportMonthlyBtn').addEventListener('click', () => {
+      downloadCsv('novamart_monthly_trends.csv', ['year_month', 'orders', 'net_revenue', 'gross_profit', 'target_revenue'], currentState.monthlyExport);
+    });
+    document.getElementById('exportProductsBtn').addEventListener('click', () => {
+      const headers = ['revenue_rank', 'product_id', 'product_name', 'category', 'sub_category', 'units_sold', 'net_revenue', 'gross_profit', 'margin_pct', 'avg_discount_pct', 'line_return_rate_pct'];
+      downloadCsv('novamart_product_performance.csv', headers, DATA.queries.Q3.rows);
+    });
+    document.getElementById('exportCustomersBtn').addEventListener('click', () => {
+      const headers = ['customer_id', 'customer_name', 'segment', 'loyalty_tier', 'region_name', 'order_frequency', 'recency_days', 'lifetime_revenue', 'lifetime_profit', 'rfm_tier'];
+      downloadCsv('novamart_top_customers.csv', headers, DATA.queries.Q7.rows);
+    });
+    document.getElementById('exportRegionsBtn').addEventListener('click', () => {
+      downloadCsv('novamart_regional_targets.csv', ['region_name', 'orders', 'actual_revenue', 'target_revenue', 'variance', 'attainment_pct', 'margin_pct'], currentState.regionExport);
+    });
+
+    function bindTooltips() {
+      const tip = document.getElementById('tooltip');
+      document.querySelectorAll('.svg-tip').forEach((el) => {
+        el.addEventListener('mousemove', (e) => {
+          tip.style.display = 'block';
+          tip.textContent = el.dataset.tip;
+          tip.style.left = (e.clientX + 12) + 'px';
+          tip.style.top = (e.clientY - 28) + 'px';
+        });
+        el.addEventListener('mouseleave', () => {
+          tip.style.display = 'none';
+        });
+      });
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>

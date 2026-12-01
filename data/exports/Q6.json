@@ -1,0 +1,56 @@
+{
+  "id": "Q6",
+  "title": "RFM Customer Tier Distribution & Value Concentration",
+  "rows": [
+    {
+      "rfm_tier": "Champions",
+      "customer_count": 107,
+      "customer_share_pct": 20.74,
+      "avg_recency_days": 21.4,
+      "avg_orders": 13.6,
+      "total_revenue": 5811897.79,
+      "revenue_share_pct": 34.04,
+      "avg_customer_revenue": 54316.8
+    },
+    {
+      "rfm_tier": "Loyal Accounts",
+      "customer_count": 133,
+      "customer_share_pct": 25.78,
+      "avg_recency_days": 100.3,
+      "avg_orders": 13,
+      "total_revenue": 5247454.38,
+      "revenue_share_pct": 30.74,
+      "avg_customer_revenue": 39454.54
+    },
+    {
+      "rfm_tier": "Needs Re-engagement",
+      "customer_count": 143,
+      "customer_share_pct": 27.71,
+      "avg_recency_days": 119,
+      "avg_orders": 6.4,
+      "total_revenue": 2870488.07,
+      "revenue_share_pct": 16.81,
+      "avg_customer_revenue": 20073.34
+    },
+    {
+      "rfm_tier": "At-Risk High Value",
+      "customer_count": 40,
+      "customer_share_pct": 7.75,
+      "avg_recency_days": 153.9,
+      "avg_orders": 7.5,
+      "total_revenue": 1750616.6,
+      "revenue_share_pct": 10.25,
+      "avg_customer_revenue": 43765.42
+    },
+    {
+      "rfm_tier": "Promising / Recent",
+      "customer_count": 93,
+      "customer_share_pct": 18.02,
+      "avg_recency_days": 23.4,
+      "avg_orders": 6.6,
+      "total_revenue": 1390953.86,
+      "revenue_share_pct": 8.15,
+      "avg_customer_revenue": 14956.49
+    }
+  ]
+}
